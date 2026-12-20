@@ -1,132 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-label="Jung Minkyu (정민규) — AI-Assisted Builder across Web, Games &amp; Fintech">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 376" width="100%" role="img" aria-label="Jung Minkyu — AI-Assisted Builder across Web, Games &amp; Fintech">
   <defs>
-    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131B29"/>
-    </linearGradient>
-    <radialGradient id="glow-dark" cx="78%" cy="32%" r="48%">
-      <stop offset="0%" stop-color="#2785FF" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#2785FF" stop-opacity="0"/>
+    <clipPath id="bento-clip-dark">
+      <rect width="1200" height="376" rx="22"/>
+    </clipPath>
+    <radialGradient id="hero-glow-dark" cx="18%" cy="12%" r="65%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(138,184,255,0.06)" stroke-width="1"/>
-    </pattern>
-    <clipPath id="clip-dark">
-      <rect width="1200" height="340" rx="22"/>
-    </clipPath>
-    <clipPath id="type-dark">
-      <rect x="64" y="198" width="0" height="32">
-        <animate attributeName="width" from="0" to="520" dur="2.0s" begin="0.3s" fill="freeze"/>
-      </rect>
-    </clipPath>
   </defs>
 
-  <g clip-path="url(#clip-dark)">
-    <rect width="1200" height="340" rx="22" fill="url(#bg-dark)"/>
-    <rect width="1200" height="340" fill="url(#grid-dark)"/>
-    <rect width="1200" height="340" fill="url(#glow-dark)"/>
+  <g clip-path="url(#bento-clip-dark)" font-family="'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif">
+    <!-- Outer Neutral Canvas -->
+    <rect width="1200" height="376" rx="22" fill="#0B0F17"/>
 
-    <!-- Left Hero Typography -->
-    <g font-family="'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif">
-      <rect x="64" y="44" width="236" height="28" rx="14" fill="#172235" stroke="#2B4063" stroke-width="1"/>
-      <circle cx="82" cy="58" r="4.2" fill="#3FE08A">
-        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
-      </circle>
-      <text x="95" y="62.5" font-size="12" font-weight="700" fill="#9AC4FF" letter-spacing="0.4">AI-DRIVEN SYSTEMS BUILDER</text>
+    <!-- LEFT HERO BENTO TILE (548 x 328) -->
+    <rect x="24" y="24" width="548" height="328" rx="18" fill="#141C2B" stroke="#243044" stroke-width="1"/>
+    <rect x="24" y="24" width="548" height="328" rx="18" fill="url(#hero-glow-dark)"/>
 
-      <text x="64" y="132" font-size="50" font-weight="800" fill="#F0F6FC" letter-spacing="-1.2">Jung Minkyu</text>
-      <text x="380" y="130" font-size="24" font-weight="600" fill="#8B949E">정민규</text>
+    <!-- Status Pill -->
+    <rect x="52" y="52" width="236" height="28" rx="14" fill="#17253B" stroke="#27416B" stroke-width="1"/>
+    <circle cx="70" cy="66" r="4" fill="#3FE08A">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="82" y="70.5" font-size="11.5" font-weight="700" fill="#58A6FF" letter-spacing="0.5">AI-ASSISTED SYSTEMS BUILDER</text>
 
-      <text x="64" y="172" font-size="18.5" font-weight="600" fill="#C9D1D9">Web Services · Games · Fintech · Backend Systems</text>
+    <!-- Name -->
+    <text x="52" y="138" font-size="48" font-weight="800" fill="#F3F6FC" letter-spacing="-1.2">Jung Minkyu</text>
+    <text x="356" y="136" font-size="22" font-weight="600" fill="#7D8B9F">정민규</text>
 
-      <g clip-path="url(#type-dark)">
-        <text x="64" y="218" font-size="13.5" font-weight="500" fill="#8B949E" font-family="'Consolas', 'SFMono-Regular', monospace">Pushing beyond limits with AI — build fast, measure, keep running.</text>
-      </g>
-      <rect x="64" y="203" width="2.5" height="19" rx="1" fill="#58A6FF">
-        <animate attributeName="x" from="64" to="556" dur="2.0s" begin="0.3s" fill="freeze"/>
-        <animate attributeName="opacity" values="1;0;1" dur="1.0s" begin="2.3s" repeatCount="indefinite"/>
+    <!-- Positioning copy -->
+    <text x="52" y="182" font-size="17" font-weight="600" fill="#B8C4D4">Building across Web, Games &amp; Fintech with AI.</text>
+    <text x="52" y="210" font-size="14" font-weight="400" fill="#7A899E">Pushing beyond limits to adapt fast — ship real products,</text>
+    <text x="52" y="232" font-size="14" font-weight="400" fill="#7A899E">prove fixes with data, and keep services running.</text>
+
+    <!-- Bottom Domain Chips (2 clean rows or 1 crisp row) -->
+    <g font-size="12" font-weight="600">
+      <rect x="52" y="266" width="112" height="28" rx="8" fill="#182131" stroke="#2A3850" stroke-width="1"/>
+      <text x="108" y="284" text-anchor="middle" fill="#B8C4D4">Web Services</text>
+
+      <rect x="172" y="266" width="94" height="28" rx="8" fill="#182131" stroke="#2A3850" stroke-width="1"/>
+      <text x="219" y="284" text-anchor="middle" fill="#B8C4D4">3D Games</text>
+
+      <rect x="274" y="266" width="84" height="28" rx="8" fill="#182131" stroke="#2A3850" stroke-width="1"/>
+      <text x="316" y="284" text-anchor="middle" fill="#B8C4D4">Fintech</text>
+
+      <rect x="366" y="266" width="146" height="28" rx="8" fill="#182131" stroke="#2A3850" stroke-width="1"/>
+      <text x="439" y="284" text-anchor="middle" fill="#B8C4D4">Docker · K8s Study</text>
+    </g>
+
+    <!-- Subtle bottom location/education footnote inside hero -->
+    <text x="52" y="328" font-size="11.5" font-weight="500" fill="#7A899E" font-family="'Consolas', 'SFMono-Regular', monospace">Seoul / Pangyo · SKALA 4th (862h) · B.S. Applied Software</text>
+
+    <!-- RIGHT 2x2 LIVE BENTO KPI GRID -->
+    <!-- Tile 1 (Top-Left): TICK LATENCY -->
+    <g>
+      <rect x="588" y="24" width="286" height="156" rx="18" fill="#121824" stroke="#243044" stroke-width="1"/>
+      <text x="612" y="54" font-size="11" font-weight="700" fill="#7A899E" letter-spacing="0.8" font-family="'Consolas', monospace">TICK LATENCY · 100 PLAYERS</text>
+
+      <text x="612" y="102" font-size="36" font-weight="800" fill="#F3F6FC" font-family="'Consolas', monospace">28.7ms</text>
+      <rect x="760" y="76" width="64" height="24" rx="12" fill="#102921" stroke="#1E5240" stroke-width="1"/>
+      <text x="792" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="#3FE08A" font-family="'Consolas', monospace">-94.6%</text>
+
+      <text x="612" y="128" font-size="12" fill="#7A899E">Server Room Simulator (537ms → 28.7ms)</text>
+
+      <!-- Animated latency reduction bar -->
+      <rect x="612" y="144" width="238" height="8" rx="4" fill="#1B2435"/>
+      <rect x="612" y="144" width="238" height="8" rx="4" fill="#3FE08A">
+        <animate attributeName="width" values="238;238;38;38;238" keyTimes="0;0.15;0.45;0.88;1" dur="5.2s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#FF6B6B;#FF6B6B;#3FE08A;#3FE08A;#FF6B6B" keyTimes="0;0.15;0.45;0.88;1" dur="5.2s" repeatCount="indefinite"/>
       </rect>
+    </g>
 
-      <g font-size="12" font-weight="600">
-        <rect x="64" y="258" width="152" height="30" rx="8" fill="#161E2E" stroke="#2D405E" stroke-width="1"/>
-        <text x="78" y="277" fill="#C9D1D9">AI Cross-Domain Build</text>
+    <!-- Tile 2 (Top-Right): LIVE OPERATIONS -->
+    <g>
+      <rect x="890" y="24" width="286" height="156" rx="18" fill="#121824" stroke="#243044" stroke-width="1"/>
+      <text x="914" y="54" font-size="11" font-weight="700" fill="#7A899E" letter-spacing="0.8" font-family="'Consolas', monospace">LIVE SERVICE · WARHOP</text>
 
-        <rect x="226" y="258" width="136" height="30" rx="8" fill="#161E2E" stroke="#2D405E" stroke-width="1"/>
-        <text x="240" y="277" fill="#C9D1D9">28.7ms Tick Engine</text>
+      <text x="914" y="102" font-size="36" font-weight="800" fill="#F3F6FC" font-family="'Consolas', monospace">262</text>
+      <rect x="996" y="76" width="64" height="24" rx="12" fill="#17253B" stroke="#27416B" stroke-width="1"/>
+      <circle cx="1010" cy="88" r="3.2" fill="#58A6FF">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1036" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#58A6FF" font-family="'Consolas', monospace">LIVE</text>
 
-        <rect x="372" y="258" width="134" height="30" rx="8" fill="#161E2E" stroke="#2D405E" stroke-width="1"/>
-        <text x="386" y="277" fill="#C9D1D9">Docker · K8s Study</text>
+      <text x="914" y="128" font-size="12" fill="#7A899E">Sign-ups · Cloudflare Pages + EC2</text>
+
+      <!-- Animated mini bar telemetry -->
+      <g>
+        <rect x="914" y="148" width="18" height="10" rx="2" fill="#58A6FF" opacity="0.45"/>
+        <rect x="938" y="144" width="18" height="14" rx="2" fill="#58A6FF" opacity="0.55"/>
+        <rect x="962" y="140" width="18" height="18" rx="2" fill="#58A6FF" opacity="0.65"/>
+        <rect x="986" y="145" width="18" height="13" rx="2" fill="#58A6FF" opacity="0.72"/>
+        <rect x="1010" y="138" width="18" height="20" rx="2" fill="#58A6FF" opacity="0.82"/>
+        <rect x="1034" y="142" width="18" height="16" rx="2" fill="#58A6FF" opacity="0.90"/>
+        <rect x="1058" y="135" width="18" height="23" rx="2" fill="#58A6FF">
+          <animate attributeName="height" values="23;16;23" dur="2.6s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="135;142;135" dur="2.6s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="1082" y="139" width="18" height="19" rx="2" fill="#3FE08A">
+          <animate attributeName="height" values="19;24;19" dur="2.2s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="139;134;139" dur="2.2s" repeatCount="indefinite"/>
+        </rect>
       </g>
     </g>
 
-    <!-- Right Interactive End-to-End Flow -->
-    <g font-family="'Consolas', 'SFMono-Regular', 'Segoe UI', monospace">
-      <path d="M 744 102 C 792 102, 792 146, 838 146" fill="none" stroke="#2F4568" stroke-width="2" stroke-dasharray="4 5"/>
-      <path d="M 744 190 C 792 190, 792 146, 838 146" fill="none" stroke="#2F4568" stroke-width="2" stroke-dasharray="4 5"/>
-      <path d="M 986 134 C 1022 134, 1022 96, 1054 96" fill="none" stroke="#2F4568" stroke-width="2" stroke-dasharray="4 5"/>
-      <path d="M 986 158 C 1022 158, 1022 194, 1054 194" fill="none" stroke="#2F4568" stroke-width="2" stroke-dasharray="4 5"/>
+    <!-- Tile 3 (Bottom-Left): AI CROSS-DOMAIN -->
+    <g>
+      <rect x="588" y="196" width="286" height="156" rx="18" fill="#121824" stroke="#243044" stroke-width="1"/>
+      <text x="612" y="226" font-size="11" font-weight="700" fill="#7A899E" letter-spacing="0.8" font-family="'Consolas', monospace">AI-DRIVEN EXECUTION</text>
 
-      <circle r="4" fill="#58A6FF">
-        <animateMotion dur="2.1s" repeatCount="indefinite" path="M 744 102 C 792 102, 792 146, 838 146"/>
+      <text x="612" y="274" font-size="34" font-weight="800" fill="#F3F6FC" font-family="'Consolas', monospace">4 Domains</text>
+      <text x="612" y="300" font-size="12" fill="#7A899E">Web · Games · Fintech · Maritime AI</text>
+
+      <!-- 4 animated domain indicator dots -->
+      <circle cx="620" cy="326" r="5" fill="#58A6FF">
+        <animate attributeName="opacity" values="1;0.35;0.35;1" dur="3.2s" begin="0s" repeatCount="indefinite"/>
       </circle>
-      <circle r="4" fill="#D2A8FF">
-        <animateMotion dur="2.5s" begin="0.7s" repeatCount="indefinite" path="M 744 190 C 792 190, 792 146, 838 146"/>
+      <circle cx="642" cy="326" r="5" fill="#C297FF">
+        <animate attributeName="opacity" values="0.35;1;0.35;0.35" dur="3.2s" begin="0s" repeatCount="indefinite"/>
       </circle>
-      <circle r="4" fill="#3FE08A">
-        <animateMotion dur="1.9s" begin="0.4s" repeatCount="indefinite" path="M 986 134 C 1022 134, 1022 96, 1054 96"/>
+      <circle cx="664" cy="326" r="5" fill="#F2A33A">
+        <animate attributeName="opacity" values="0.35;0.35;1;0.35" dur="3.2s" begin="0s" repeatCount="indefinite"/>
       </circle>
-      <circle r="4" fill="#F2A33A">
-        <animateMotion dur="2.3s" begin="1.1s" repeatCount="indefinite" path="M 986 158 C 1022 158, 1022 194, 1054 194"/>
+      <circle cx="686" cy="326" r="5" fill="#3FE08A">
+        <animate attributeName="opacity" values="0.35;0.35;0.35;1" dur="3.2s" begin="0s" repeatCount="indefinite"/>
       </circle>
+      <text x="704" y="330" font-size="11.5" font-weight="600" fill="#7A899E" font-family="'Consolas', monospace">Fast Prototyping</text>
+    </g>
 
-      <!-- Node 1: Web & Games -->
-      <rect x="614" y="72" width="130" height="60" rx="12" fill="#161E2E" stroke="#2D405E" stroke-width="1.2"/>
-      <circle cx="632" cy="92" r="4" fill="#58A6FF"/>
-      <text x="644" y="96" font-size="11" font-weight="700" fill="#F0F6FC">WEB · GAMES</text>
-      <text x="628" y="117" font-size="10.5" fill="#8B949E">React · Three.js</text>
+    <!-- Tile 4 (Bottom-Right): INCIDENT RECOVERY -->
+    <g>
+      <rect x="890" y="196" width="286" height="156" rx="18" fill="#121824" stroke="#243044" stroke-width="1"/>
+      <text x="914" y="226" font-size="11" font-weight="700" fill="#7A899E" letter-spacing="0.8" font-family="'Consolas', monospace">DEPLOY SAFETY · D-MIN</text>
 
-      <!-- Node 2: AI & Fintech -->
-      <rect x="614" y="160" width="130" height="60" rx="12" fill="#161E2E" stroke="#2D405E" stroke-width="1.2"/>
-      <circle cx="632" cy="180" r="4" fill="#D2A8FF"/>
-      <text x="644" y="184" font-size="11" font-weight="700" fill="#F0F6FC">AI · FINTECH</text>
-      <text x="628" y="205" font-size="10.5" fill="#8B949E">LLM · Rules · Data</text>
+      <text x="914" y="274" font-size="34" font-weight="800" fill="#F3F6FC" font-family="'Consolas', monospace">300s Gate</text>
+      <text x="914" y="300" font-size="12" fill="#7A899E">OOMKill fix · New-Pod Auto-Rollback</text>
 
-      <!-- Center Node: Core Backend -->
-      <rect x="838" y="106" width="148" height="80" rx="14" fill="#161E2E" stroke="#58A6FF" stroke-width="1.6"/>
-      <circle cx="856" cy="128" r="4.5" fill="#3FE08A">
-        <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
-      </circle>
-      <text x="869" y="132" font-size="11.5" font-weight="700" fill="#F0F6FC">CORE ENGINE</text>
-      <text x="854" y="153" font-size="10.5" fill="#8B949E">Spring · FastAPI</text>
-      <text x="854" y="172" font-size="10.5" font-weight="700" fill="#58A6FF">tick 28.7ms · OK</text>
-
-      <!-- Right Top Node: Deploy / K8s Basics -->
-      <rect x="1054" y="66" width="102" height="60" rx="12" fill="#161E2E" stroke="#2D405E" stroke-width="1.2"/>
-      <circle cx="1070" cy="86" r="4" fill="#3FE08A"/>
-      <text x="1081" y="90" font-size="11" font-weight="700" fill="#F0F6FC">DEPLOY</text>
-      <text x="1068" y="111" font-size="10" fill="#8B949E">Docker · K8s</text>
-
-      <!-- Right Bottom Node: DB -->
-      <rect x="1054" y="164" width="102" height="60" rx="12" fill="#161E2E" stroke="#2D405E" stroke-width="1.2"/>
-      <circle cx="1070" cy="184" r="4" fill="#F2A33A"/>
-      <text x="1081" y="188" font-size="11" font-weight="700" fill="#F0F6FC">DATA</text>
-      <text x="1068" y="209" font-size="10" fill="#8B949E">PostgreSQL</text>
-
-      <!-- Bottom Live Telemetry Strip -->
-      <rect x="614" y="242" width="542" height="54" rx="12" fill="#0B1018" stroke="#2D405E" stroke-width="1.2"/>
-      <circle cx="634" cy="269" r="4.5" fill="#3FE08A">
-        <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
-      </circle>
-      <text x="648" y="265" font-size="10.5" font-weight="700" fill="#F0F6FC">ITERATE · MEASURE · SHIP</text>
-      <text x="648" y="282" font-size="10" fill="#8B949E">AI Prototyping · Logs &amp; Metrics · Fast Iteration</text>
-
-      <path d="M 928 272 L 952 272 L 962 256 L 972 284 L 982 266 L 992 272 L 1032 272 L 1042 258 L 1052 282 L 1062 268 L 1072 272 L 1136 272"
+      <!-- Live telemetry pulse wave -->
+      <path d="M 914 328 L 954 328 L 966 314 L 978 338 L 990 322 L 1002 328 L 1054 328 L 1066 316 L 1078 336 L 1090 324 L 1102 328 L 1148 328"
             fill="none" stroke="#3FE08A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
-            stroke-dasharray="240" stroke-dashoffset="240">
-        <animate attributeName="stroke-dashoffset" values="240;0;0;-240" keyTimes="0;0.45;0.75;1" dur="3.4s" repeatCount="indefinite"/>
+            stroke-dasharray="260" stroke-dashoffset="260">
+        <animate attributeName="stroke-dashoffset" values="260;0;0;-260" keyTimes="0;0.45;0.78;1" dur="3.6s" repeatCount="indefinite"/>
       </path>
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="1199" height="339" rx="22" fill="none" stroke="#26344B" stroke-width="1"/>
+  <!-- Crisp 1px outer frame -->
+  <rect x="0.5" y="0.5" width="1199" height="375" rx="22" fill="none" stroke="#212B3B" stroke-width="1"/>
 </svg>
