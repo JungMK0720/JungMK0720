@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/header-dark.svg">
-    <img alt="Jung Minkyu (정민규) — AI-Assisted Builder across Web, Games & Fintech" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/header-light.svg" width="100%">
+    <img alt="Jung Minkyu — AI-Assisted Builder across Web, Games & Fintech" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/header-light.svg" width="100%">
   </picture>
 </p>
 
@@ -15,24 +15,24 @@
 
 ---
 
-### 안녕하세요, 정민규입니다.
+### Hi, I'm Minkyu.
 
-**AI를 적극 활용해 웹 서비스, 게임, 핀테크, 데이터 분석까지 분야를 가리지 않고 직접 만들어 보고 있습니다.**  
-빠른 적응력과 실전 AI 활용 역량을 키우기 위해 익숙한 영역에 머무르지 않고, **스스로의 한계를 넘는 시도**를 계속 이어가고 있습니다. 문제가 생기면 먼저 서비스를 복구한 뒤 로그와 메트릭으로 원인을 추적하고, 반복되는 검증은 코드로 옮기는 방식으로 일합니다.
+I actively leverage **AI tools to build across domains — web services, real-time games, fintech, and data analysis**.  
+Rather than staying inside a comfort zone, I keep pushing past my own limits to build fast adaptability and practical AI-assisted engineering skills. When something breaks, I restore service first, narrow down the root cause with logs and metrics, and turn manual checks into code.
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <strong>01 · 분야를 가리지 않는 시도</strong><br>
-      <sub>웹 서비스·실시간 게임·핀테크·AI 에이전트까지 도메인 경계 없이 직접 기획하고 만들어 보며 시야를 넓히고 있습니다.</sub>
+      <strong>01 · Cross-Domain Building</strong><br>
+      <sub>Shipping web apps, real-time games, fintech services, and AI agents without restricting myself to a single domain.</sub>
     </td>
     <td width="33%" valign="top">
-      <strong>02 · AI로 한계를 넘는 빠른 적응</strong><br>
-      <sub>기획 프로토타이핑부터 구현·디버깅까지 AI 도구를 적극 결합해 낯선 기술 스택에도 빠르게 적응하고 실행력을 끌어올립니다.</sub>
+      <strong>02 · Pushing Limits with AI</strong><br>
+      <sub>Combining AI across planning, prototyping, implementation, and debugging to adapt rapidly to unfamiliar stacks.</sub>
     </td>
     <td width="33%" valign="top">
-      <strong>03 · 수치로 검증하고 끝까지 해결</strong><br>
-      <sub>부하 테스트(<code>537ms → 28.7ms</code>), 네트워크 지연 측정, 장애 원인 추적처럼 데이터로 확인하고 끝까지 고칩니다.</sub>
+      <strong>03 · Verify with Data</strong><br>
+      <sub>Proving fixes with numbers — from load tests (<code>537 ms → 28.7 ms</code>) and network latency analysis to production incident metrics.</sub>
     </td>
   </tr>
 </table>
@@ -41,36 +41,36 @@
 
 ## Flagship Projects
 
-### 1. D-MIN · 선석 운영 &amp; 체선료 최적화 AI 콘솔
-<sub>SKALA 4th 파이널 프로젝트 · 6인 팀 (배포·모니터링 담당) · 2026.11 – 2026.12 · <a href="https://github.com/team-laytime/D-MIN-front">Frontend Repo</a></sub>  
+### 1. D-MIN · Berth Operations &amp; Demurrage Optimization AI Console
+<sub>SKALA 4th Final Project · Team of 6 (Deployment &amp; Monitoring) · Nov–Dec 2026 · <a href="https://github.com/team-laytime/D-MIN-front">Frontend Repo</a></sub>  
 <sub><code>Amazon EKS</code> <code>RDS PostgreSQL</code> <code>GitHub Actions</code> <code>Prometheus</code> <code>Grafana</code> <code>React 19</code> <code>AI Agent</code></sub>
 
 <p align="center">
-  <img alt="D-MIN — 실제 선석 운영 현황, 후보 비교 최적화, AI 청구 브리핑 및 의견 메일 모션 그래픽" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/dmin-motion.webp" width="100%">
+  <img alt="D-MIN — Berth status, candidate optimization, AI claim briefing, and counter-claim email motion graphic" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/dmin-motion.webp" width="100%">
 </p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Service · 체선료 최적화 &amp; AI 정산</strong>
+      <strong>Service · Demurrage Optimization &amp; AI Settlement</strong>
       <ul>
-        <li><b>운영 현황 &amp; 선석 최적화:</b> 울산항 부두·강풍 경보·입항 21척을 통합 관제하고 현장 조건 3건 반영 재계산으로 후보 A/B/C 체선료를 실시간 비교합니다.</li>
-        <li><b>계약 대조 &amp; AI 협상:</b> 용선 계약서(C/P)와 SOF 기록을 대조해 쟁점·금액 차이를 요약하고 선주 반박 메일 초안까지 자동 작성합니다.</li>
+        <li><b>Berth status &amp; optimization:</b> Monitors Ulsan terminal berths, gale alerts, and 21 incoming vessels, recalculating candidate plans A/B/C in real time with on-site constraint changes.</li>
+        <li><b>Contract review &amp; AI negotiation:</b> Cross-checks charter-party clauses against SOF logs, summarizes claim disputes, and drafts counter-claim emails to shipowners.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <strong>My Role · 배포 &amp; 장애 대응</strong>
+      <strong>My Role · Deployment &amp; Incident Response</strong>
       <ul>
-        <li><b>OOMKill 원인 해결:</b> 컨테이너 한도 상향으로 즉시 복구한 뒤, JVM 힙 외 여유 공간이 50Mi뿐이던 설정을 교정했습니다.</li>
-        <li><b>DB 마이그레이션 점검:</b> 이력 꼬임으로 발생한 재시작 장애를 복구하고, 배포 전 자동 검증 단계를 파이프라인에 추가했습니다.</li>
-        <li><b>300초 자동 롤백:</b> 배포 후 300초 메트릭 판정을 신규 Pod에만 스코핑해 초기 오탐을 제거했습니다.</li>
+        <li><b>OOMKill fix:</b> Raised container limits to restore service immediately, then corrected a JVM setting that left only 50Mi outside the heap.</li>
+        <li><b>DB migration gate:</b> Restored a broken migration history causing restart loops and added an automated check to the deploy pipeline.</li>
+        <li><b>300s auto-rollback:</b> Scoped 300-second post-deploy metric checks to newly rolled Pods only, eliminating day-one false alarms.</li>
       </ul>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>📈 D-MIN 운영 증빙: Grafana 컨테이너 메모리 안정화 패널</b></summary>
+<summary><b>📈 D-MIN Observability: Grafana container memory panel</b></summary>
 <br>
 <p align="center">
   <img alt="Grafana panel of server memory against its container limit" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/dmin-memory.webp" width="75%">
@@ -86,29 +86,29 @@
       <img alt="Server Room Simulator — disk I/O alert on web-01" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/srs.webp" width="100%">
       <br><br>
       <strong>Server Room Simulator</strong><br>
-      <sub>AI 코딩 도구와 함께 만든 3D 서버실 장애 대응 시뮬레이터 · 개인 프로젝트 · 2026.10</sub><br>
+      <sub>3D server failure simulation web game built with AI coding tools · Solo · Oct 2026</sub><br>
       <sub><code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code> <code>Three.js</code></sub>
       <ul>
-        <li><b>틱 예산 확보:</b> 100명 동시 부하 시 클라이언트 전송을 틱 루프에서 분리해 최악 틱을 <b>537 ms → 28.7 ms</b>(100ms 예산 이내)로 단축했습니다.</li>
-        <li><b>장애 복구 설계:</b> 디스크 가득 참 시 무음 저장 실패(27초 손실)를 즉시 노출하고, 손상 세이브는 2세대 롤링 백업에서 자동 복구합니다.</li>
+        <li><b>Tick budget:</b> Moved client broadcasts off the 100 ms tick loop under a 100-player load test, cutting worst tick from <b>537 ms → 28.7 ms</b>.</li>
+        <li><b>Failure recovery:</b> Surfaced silent disk-full save failures (27 s loss) immediately and added automatic recovery across two rolling backup generations.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <img alt="Warhop — live multiplayer browser game" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/warhop.webp" width="100%">
       <br><br>
       <strong><a href="https://github.com/minkyu-k530/warhop-core">Warhop</a></strong><br>
-      <sub>직접 운영 중인 브라우저 멀티플레이어 게임 · 가입자 262명 · 2026.11 – 현재</sub><br>
+      <sub>Live browser multiplayer game operated in production · 262 sign-ups · Nov 2026–Now</sub><br>
       <sub><code>Cloudflare Pages</code> <code>Supabase</code> <code>AWS EC2</code> <code>Terraform</code></sub>
       <ul>
-        <li><b>서비스 이전:</b> 기존 호스트 장애 시 Cloudflare Pages + AWS EC2 신규 도메인으로 서비스를 안정적으로 이전했습니다.</li>
-        <li><b>데이터 무결성 &amp; 배포:</b> 클라이언트 총점 신뢰 버그를 서버 델타 검증으로 수정하고, 진행 중 매치 확인 절차를 배포 스크립트에 반영했습니다.</li>
+        <li><b>Service migration:</b> Migrated the live game to a new domain on Cloudflare Pages and AWS EC2 when the previous host went down.</li>
+        <li><b>Integrity &amp; safer deploys:</b> Fixed a points bug by accepting server-validated deltas instead of client totals, and added active-match checks to deploy steps.</li>
       </ul>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>📊 Server Room Simulator 성능 검증: 100명 부하 테스트 (537 ms → 28.7 ms)</b></summary>
+<summary><b>📊 Server Room Simulator Benchmark: 100-player load test (537 ms → 28.7 ms)</b></summary>
 <br>
 <p align="center">
   <picture>
@@ -120,46 +120,46 @@
 
 ---
 
-## Project Index — 분야별 전체 프로젝트
+## Project Index — By Domain
 
-### 1) AI Services · Cloud &amp; Backend
-| 프로젝트 | 유형 | 핵심 내용 | 주요 기술 |
+### 1) AI Services · Backend &amp; Cloud Study
+| Project | Type | Summary | Stack |
 | --- | --- | --- | --- |
-| **[D-MIN](https://github.com/team-laytime/D-MIN-front)** | `SKALA 파이널` | 울산항 선석·체선료 최적화 및 AI 청구 정산 서비스 (배포·모니터링 담당) | `EKS` `RDS` `Prometheus` `Grafana` `AI Agent` |
-| **[따릉이 재배치 관제](https://github.com/minkyu-k530/skala_seoul_bike)** | `SKALA 캡스톤` | OR-Tools 경로 최적화 + RAG MCP + AI Agent 기반 따릉이 재배치 시스템 | `Python` `OR-Tools` `MCP` `RAG` `Docker` |
-| **[SKALA Agile MSA](https://github.com/minkyu-k530/SKALA-Agile-MSA)** | `SKALA 팀` | 5조 애자일 MSA 팀 프로젝트 및 ML 서빙 파이프라인 구축 | `Python` `MSA` `ML` `Agile` |
-| **PlantGuard AI** | `AI 팀` | 반도체 설비 8대 학습 기반 미지 설비 조기 이상예지 모델 (4인 팀) | `Python` `Time-Series` `ML` |
-| **[k8s-study](https://github.com/JungMK0720/k8s-study)** · **[argocd-practice](https://github.com/JungMK0720/argocd-practice)** | `기초 학습` | Kubernetes · ArgoCD · GitHub Actions 기본 개념 및 실습 기록 (기초 공부 중) | `Kubernetes` `ArgoCD` `GitHub Actions` |
+| **[D-MIN](https://github.com/team-laytime/D-MIN-front)** | `SKALA Final` | Berth &amp; demurrage optimization console with AI claim settlement (deployment &amp; monitoring) | `EKS` `RDS` `Prometheus` `Grafana` `AI Agent` |
+| **[Seoul Bike Rebalancing](https://github.com/minkyu-k530/skala_seoul_bike)** | `SKALA Capstone` | Public bike rebalancing optimization using OR-Tools, RAG MCP, and an AI Agent | `Python` `OR-Tools` `MCP` `RAG` `Docker` |
+| **[SKALA Agile MSA](https://github.com/minkyu-k530/SKALA-Agile-MSA)** | `AI-Assisted · Team` | Agile MSA team project &amp; ML serving pipeline built with AI-assisted development | `Python` `MSA` `AI-Assisted` `ML` |
+| **PlantGuard AI** | `AI-Assisted · Team` | Semiconductor equipment failure prediction trained on 8 machines, built with AI-assisted workflows (team of 4) | `Python` `Time-Series` `AI-Assisted` `ML` |
+| **[k8s-study](https://github.com/JungMK0720/k8s-study)** · **[argocd-practice](https://github.com/JungMK0720/argocd-practice)** | `Fundamentals` | Ongoing foundational study notes and hands-on exercises for Kubernetes, ArgoCD, and GitHub Actions | `Kubernetes` `ArgoCD` `GitHub Actions` |
 
 ### 2) Web Games &amp; Interactive Prototypes
-| 프로젝트 | 유형 | 핵심 내용 | 주요 기술 |
+| Project | Type | Summary | Stack |
 | --- | --- | --- | --- |
-| **Server Room Simulator** | `개인` | 100ms 틱 서버 기반 3D 서버실 장애 대응 시뮬레이터 (`537ms → 28.7ms`) | `Java` `Spring Boot` `PostgreSQL` `Three.js` |
-| **[Warhop](https://github.com/minkyu-k530/warhop-core)** | `실운영` | 가입자 262명 브라우저 멀티플레이어 게임 서버·DB 운영 및 Terraform 배포 | `JavaScript` `Supabase` `EC2` `Terraform` |
-| **[sk-portwise](https://github.com/minkyu-k530/sk-portwise)** | `SKALA` | SK 울산 액체부두 2D 관제 지도 + 3D 선박 입출항 시뮬레이션 | `JavaScript` `Three.js` `Node.js` |
-| **[demurrage-desk](https://github.com/minkyu-k530/demurrage-desk)** | `SKALA` | 브라우저 내 Python(Pyodide) 엔진으로 동작하는 체선료 계산 프로토타입 | `Pyodide` `Python` `JavaScript` |
-| **[rpg-taikoon](https://github.com/minkyu-k530/rpg-taikoon)** | `3D 실험` | 판교 운중천 산책로 옆 분식 포장마차 잔잔한 3D 방치형 타이쿤 | `React` `Three.js` |
+| **Server Room Simulator** | `Solo` | 3D server room failure simulator with a 100 ms tick backend (`537 ms → 28.7 ms`) | `Java` `Spring Boot` `PostgreSQL` `Three.js` |
+| **[Warhop](https://github.com/minkyu-k530/warhop-core)** | `Live Service` | Browser multiplayer game server &amp; DB operated for 262 sign-ups with Terraform provisioning | `JavaScript` `Supabase` `EC2` `Terraform` |
+| **[sk-portwise](https://github.com/minkyu-k530/sk-portwise)** | `SKALA` | SK Ulsan liquid terminal 2D operations map + 3D vessel berthing simulation | `JavaScript` `Three.js` `Node.js` |
+| **[demurrage-desk](https://github.com/minkyu-k530/demurrage-desk)** | `SKALA` | Browser-based maritime demurrage prototype running a Python engine via Pyodide | `Pyodide` `Python` `JavaScript` |
+| **[rpg-taikoon](https://github.com/minkyu-k530/rpg-taikoon)** | `3D Experiment` | Relaxed 3D street-food stall idle tycoon set along Unjungcheon in Pangyo | `React` `Three.js` |
 
 ### 3) Fintech · Finance &amp; Performance Analysis
-| 프로젝트 | 유형 | 핵심 내용 | 주요 기술 |
+| Project | Type | Summary | Stack |
 | --- | --- | --- | --- |
-| **[FinMATE](https://github.com/oh-my-finance/omf-frontend)** | `금융 서비스` | 규칙 엔진 기반 투자 성향 진단 &amp; 파생상품 학습 서비스 | `React` `Spring Boot` `Rule Engine` |
-| **[OhMyBank](https://github.com/oh-my-bank/frontend)** · **[CapiMATE](https://github.com/oh-my-capital/frontend)** · **CardMATE** | `금융 패밀리` | 은행·캐피탈·카드 도메인 풀스택 멀티 레포 아키텍처 시리즈 | `Java` `Spring` `React` `MSA` |
-| **[compare-stock](https://github.com/minkyu-k530/compare-stock)** | `성능 분석` | 토스·한국투자 앱 체감 지연을 비복호화 네트워크 트래픽으로 정량 비교 | `Python` `Network Analysis` `Benchmark` |
-| **tradingBot** | `자동화` | 증권사 모의투자 Open API 기반 ETF 지정가 봇 (일손실 제한·킬스위치·재시도) | `Python` `Open API` `Logging` |
-| **[bank-api-practice](https://github.com/minkyu-k530/bank-api-practice)** | `백엔드` | 금융 계좌 시스템 계층별 직접 구현 실습 (동시성·트랜잭션) | `Java` `Gradle` `Docker Compose` |
+| **[FinMATE](https://github.com/oh-my-finance/omf-frontend)** | `Fintech` | Investment &amp; derivatives learning service with rule-engine based profile grading | `React` `Spring Boot` `Rule Engine` |
+| **[OhMyBank](https://github.com/oh-my-bank/frontend)** · **[CapiMATE](https://github.com/oh-my-capital/frontend)** · **CardMATE** | `Finance Suite` | Full-stack multi-repo architecture series across banking, capital, and card domains | `Java` `Spring` `React` `MSA` |
+| **[compare-stock](https://github.com/minkyu-k530/compare-stock)** | `Performance` | Compares perceived latency of stock trading apps via non-decrypting network traffic analysis | `Python` `Network Analysis` `Benchmark` |
+| **tradingBot** | `Automation` | ETF paper-trading bot on a broker Open API with limit orders, daily loss stop, kill switch, and hardened retries | `Python` `Open API` `Logging` |
+| **[bank-api-practice](https://github.com/minkyu-k530/bank-api-practice)** | `Backend` | Layered banking account system practice focused on transactions and concurrency | `Java` `Gradle` `Docker Compose` |
 
 ### 4) Web Products · Rapid Prototypes &amp; CS Foundations
-| 프로젝트 | 유형 | 핵심 내용 | 주요 기술 |
+| Project | Type | Summary | Stack |
 | --- | --- | --- | --- |
-| **[Minkyu Labs](https://minkyulabs.com)** | `포트폴리오` | 실시간 백엔드·운영 트러블슈팅 기록을 정리한 개인 프로젝트 허브 | `Web` `Architecture` `Docs` |
-| **[AdCheck (Y-ai)](https://github.com/JungMK0720/Y-ai)** | `Replit MVP` | **Replit으로 기획 기반 빠르게 프로토타이핑**한 영등포구 매장 협찬·광고 공개 정보 비교 MVP ([라이브 체험](https://jungmk0720.github.io/Y-ai/)) | `Replit` `TypeScript` `React` |
-| **[CNCF-Board](https://github.com/JungMK0720/CNCF-Board)** | `웹 실습` | CNCF 기말 발표용 단순 게시판 웹 프로젝트 | `JavaScript` `Web` |
-| **[discord-study-bot](https://github.com/JungMK0720/discord-study-bot)** | `자동화` | 2026 취업 스터디 출석·알림 자동화 디스코드 봇 | `Python` `Discord.py` |
-| **[windows-folder-icon-customizer](https://github.com/JungMK0720/windows-folder-icon-customizer)** | `유틸리티` | Windows 폴더 아이콘 일괄 커스터마이징 도구 | `Python` `Windows` |
-| **[mju-pipes-and-filters](https://github.com/JungMK0720/mju-pipes-and-filters)** · **[분산프로그래밍](https://github.com/JungMK0720/mju-distributed-programming-1)** | `CS 아키텍처` | Pipes-and-Filters 데이터 파이프라인 &amp; 분산 시스템 프로젝트 | `Java` `Architecture` `Distributed` |
+| **[Minkyu Labs](https://minkyulabs.com)** | `Portfolio` | Personal engineering hub documenting real-time backend architecture and incident write-ups | `Web` `Architecture` `Docs` |
+| **[AdCheck (Y-ai)](https://github.com/JungMK0720/Y-ai)** | `Replit MVP` | Rapid planning-driven MVP **prototyped with Replit** to compare public sponsorship/ad signals for local venues ([Live Demo](https://jungmk0720.github.io/Y-ai/)) | `Replit` `TypeScript` `React` |
+| **[CNCF-Board](https://github.com/JungMK0720/CNCF-Board)** | `Web Practice` | Simple bulletin board web project built for a CNCF final presentation | `JavaScript` `Web` |
+| **[discord-study-bot](https://github.com/JungMK0720/discord-study-bot)** | `Automation` | Discord bot automating attendance checks and reminders for a 2026 job-prep study group | `Python` `Discord.py` |
+| **[windows-folder-icon-customizer](https://github.com/JungMK0720/windows-folder-icon-customizer)** | `Utility` | Desktop utility for batch-customizing Windows folder icons | `Python` `Windows` |
+| **[mju-pipes-and-filters](https://github.com/JungMK0720/mju-pipes-and-filters)** · **[Distributed Systems](https://github.com/JungMK0720/mju-distributed-programming-1)** | `CS Foundations` | Pipes-and-Filters data pipeline and distributed programming coursework | `Java` `Architecture` `Distributed` |
 
-<sub>링크가 없는 프로젝트는 비공개 저장소입니다. SKALA 주차별 실습 저장소는 <a href="https://github.com/minkyu-k530">@minkyu-k530</a>에 라벨링·아카이브되어 있습니다.</sub>
+<sub>Projects without a link are private repositories. SKALA weekly coursework is labeled and archived on <a href="https://github.com/minkyu-k530">@minkyu-k530</a>.</sub>
 
 ---
 
@@ -172,7 +172,7 @@
   </picture>
 </p>
 
-<sub>Kubernetes 및 클라우드 인프라는 팀 프로젝트 배포를 경험하며 기초부터 꾸준히 학습하고 있습니다.</sub>
+<sub>Currently building up Kubernetes and cloud infrastructure fundamentals through hands-on study and team deployment experience.</sub>
 
 ---
 
@@ -200,14 +200,14 @@
 
 ## About · Certifications · Awards
 
-- **Training** SK AI Leader Academy (SKALA) 4th Cohort 수료 (`2026.07.14 – 2026.12.18`, 총 862시간)
-- **Education** 명지대학교 응용소프트웨어전공 학사 (`2026.08`)
-- **Certifications** 정보처리기사 · 빅데이터분석기사 · SQLD · ADsP
+- **Training** SK AI Leader Academy (SKALA) 4th Cohort — Completed (`Jul 14 – Dec 18, 2026`, 862 hrs)
+- **Education** Myongji University, B.S. in Applied Software (`Aug 2026`)
+- **Certifications** Engineer Information Processing · Big Data Analysis Engineer · SQLD · ADsP
 - **Awards**
-  - 컬쳐랜드 프리-미션 우수상 (3위 / 100명, `2026`)
-  - 비즈니스 모델 경진대회 최우수상 — TrustBuilder (1위 / 27팀, `2026`)
-  - 명지대 전공멘토단 최우수 활동상 (`2025`)
-  - 한국어 튜터링 우수상 — 팀장 (`2024`)
+  - Excellence Award, Cultureland Pre-Mission — 3rd of 100 (`2026`)
+  - Best Award, Business Model Competition (TrustBuilder) — 1st of 27 (`2026`)
+  - Best Active Participant Award, MJ Major Mentors (`2025`)
+  - Excellence Award, Korean Tutoring — Team Leader (`2024`)
 
 <br>
 
