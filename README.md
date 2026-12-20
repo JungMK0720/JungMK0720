@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/header-dark.svg">
-    <img alt="Jung Minkyu (정민규) — End-to-End Backend, Cloud & Real-Time Systems Engineer" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/header-light.svg" width="100%">
+    <img alt="Jung Minkyu (정민규) — AI-Assisted Builder across Web, Games & Fintech" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/header-light.svg" width="100%">
   </picture>
 </p>
 
@@ -17,22 +17,22 @@
 
 ### 안녕하세요, 정민규입니다.
 
-**브라우저 화면부터 백엔드 엔진, 데이터베이스, Kubernetes 클러스터 운영까지** 서비스의 전 구간을 직접 만들고 끝까지 책임집니다.  
-장애가 나면 먼저 복구해 서비스를 살리고, 로그와 메트릭으로 원인을 좁힌 뒤, 사람이 수동으로 확인하던 절차를 배포 파이프라인의 코드로 자동화합니다.
+**AI를 적극 활용해 웹 서비스, 게임, 핀테크, 데이터 분석까지 분야를 가리지 않고 직접 만들어 보고 있습니다.**  
+빠른 적응력과 실전 AI 활용 역량을 키우기 위해 익숙한 영역에 머무르지 않고, **스스로의 한계를 넘는 시도**를 계속 이어가고 있습니다. 문제가 생기면 먼저 서비스를 복구한 뒤 로그와 메트릭으로 원인을 추적하고, 반복되는 검증은 코드로 옮기는 방식으로 일합니다.
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <strong>01 · End-to-End 구축</strong><br>
-      <sub>React·Three.js 프론트엔드부터 Spring Boot·FastAPI 백엔드, PostgreSQL, Docker·EKS 배포까지 한 흐름으로 설계합니다.</sub>
+      <strong>01 · 분야를 가리지 않는 시도</strong><br>
+      <sub>웹 서비스·실시간 게임·핀테크·AI 에이전트까지 도메인 경계 없이 직접 기획하고 만들어 보며 시야를 넓히고 있습니다.</sub>
     </td>
     <td width="33%" valign="top">
-      <strong>02 · 실시간성 &amp; 성능 검증</strong><br>
-      <sub>100ms 틱 서버 부하 테스트(537ms → 28.7ms), 비복호화 네트워크 지연 측정 등 수치로 병목을 증명하고 개선합니다.</sub>
+      <strong>02 · AI로 한계를 넘는 빠른 적응</strong><br>
+      <sub>기획 프로토타이핑부터 구현·디버깅까지 AI 도구를 적극 결합해 낯선 기술 스택에도 빠르게 적응하고 실행력을 끌어올립니다.</sub>
     </td>
     <td width="33%" valign="top">
-      <strong>03 · 장애 복구 자동화</strong><br>
-      <sub>OOMKill 힙 여유 확보, DB 마이그레이션 게이트, 300초 신규 Pod 자동 롤백 등 재발 방지 장치를 코드화합니다.</sub>
+      <strong>03 · 수치로 검증하고 끝까지 해결</strong><br>
+      <sub>부하 테스트(<code>537ms → 28.7ms</code>), 네트워크 지연 측정, 장애 원인 추적처럼 데이터로 확인하고 끝까지 고칩니다.</sub>
     </td>
   </tr>
 </table>
@@ -42,7 +42,7 @@
 ## Flagship Projects
 
 ### 1. D-MIN · 선석 운영 &amp; 체선료 최적화 AI 콘솔
-<sub>SKALA 4th 파이널 프로젝트 · 6인 팀 (인프라·배포·모니터링 전담) · 2026.11 – 2026.12 · <a href="https://github.com/team-laytime/D-MIN-front">Frontend Repo</a></sub>  
+<sub>SKALA 4th 파이널 프로젝트 · 6인 팀 (배포·모니터링 담당) · 2026.11 – 2026.12 · <a href="https://github.com/team-laytime/D-MIN-front">Frontend Repo</a></sub>  
 <sub><code>Amazon EKS</code> <code>RDS PostgreSQL</code> <code>GitHub Actions</code> <code>Prometheus</code> <code>Grafana</code> <code>React 19</code> <code>AI Agent</code></sub>
 
 <p align="center">
@@ -59,10 +59,10 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <strong>My Ownership · 인프라 &amp; 무중단 운영</strong>
+      <strong>My Role · 배포 &amp; 장애 대응</strong>
       <ul>
-        <li><b>OOMKill 근본 해결:</b> 컨테이너 한도 상향으로 즉시 복구한 뒤, JVM 힙 외 여유 공간이 50Mi뿐이던 설정을 교정했습니다.</li>
-        <li><b>DB 마이그레이션 게이트:</b> 이력 꼬임으로 발생한 재시작 장애를 복구하고, 배포 전 자동 검증 단계를 파이프라인에 추가했습니다.</li>
+        <li><b>OOMKill 원인 해결:</b> 컨테이너 한도 상향으로 즉시 복구한 뒤, JVM 힙 외 여유 공간이 50Mi뿐이던 설정을 교정했습니다.</li>
+        <li><b>DB 마이그레이션 점검:</b> 이력 꼬임으로 발생한 재시작 장애를 복구하고, 배포 전 자동 검증 단계를 파이프라인에 추가했습니다.</li>
         <li><b>300초 자동 롤백:</b> 배포 후 300초 메트릭 판정을 신규 Pod에만 스코핑해 초기 오탐을 제거했습니다.</li>
       </ul>
     </td>
@@ -86,7 +86,7 @@
       <img alt="Server Room Simulator — disk I/O alert on web-01" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/srs.webp" width="100%">
       <br><br>
       <strong>Server Room Simulator</strong><br>
-      <sub>서버 장애 대응을 체험하는 3D 실시간 웹 시뮬레이터 · 개인 프로젝트 · 2026.10</sub><br>
+      <sub>AI 코딩 도구와 함께 만든 3D 서버실 장애 대응 시뮬레이터 · 개인 프로젝트 · 2026.10</sub><br>
       <sub><code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code> <code>Three.js</code></sub>
       <ul>
         <li><b>틱 예산 확보:</b> 100명 동시 부하 시 클라이언트 전송을 틱 루프에서 분리해 최악 틱을 <b>537 ms → 28.7 ms</b>(100ms 예산 이내)로 단축했습니다.</li>
@@ -122,24 +122,23 @@
 
 ## Project Index — 분야별 전체 프로젝트
 
-### 1) Cloud · DevOps · AI Systems
+### 1) AI Services · Cloud &amp; Backend
 | 프로젝트 | 유형 | 핵심 내용 | 주요 기술 |
 | --- | --- | --- | --- |
-| **[D-MIN](https://github.com/team-laytime/D-MIN-front)** | `SKALA 파이널` | 울산항 선석·체선료 최적화 및 AI 청구 정산 서비스 (EKS·자동롤백 전담) | `EKS` `RDS` `Prometheus` `Grafana` `AI Agent` |
+| **[D-MIN](https://github.com/team-laytime/D-MIN-front)** | `SKALA 파이널` | 울산항 선석·체선료 최적화 및 AI 청구 정산 서비스 (배포·모니터링 담당) | `EKS` `RDS` `Prometheus` `Grafana` `AI Agent` |
 | **[따릉이 재배치 관제](https://github.com/minkyu-k530/skala_seoul_bike)** | `SKALA 캡스톤` | OR-Tools 경로 최적화 + RAG MCP + AI Agent 기반 따릉이 재배치 시스템 | `Python` `OR-Tools` `MCP` `RAG` `Docker` |
 | **[SKALA Agile MSA](https://github.com/minkyu-k530/SKALA-Agile-MSA)** | `SKALA 팀` | 5조 애자일 MSA 팀 프로젝트 및 ML 서빙 파이프라인 구축 | `Python` `MSA` `ML` `Agile` |
 | **PlantGuard AI** | `AI 팀` | 반도체 설비 8대 학습 기반 미지 설비 조기 이상예지 모델 (4인 팀) | `Python` `Time-Series` `ML` |
-| **[CNCF-Board](https://github.com/JungMK0720/CNCF-Board)** · **[k8s-study](https://github.com/JungMK0720/k8s-study)** | `인프라` | Kubernetes · ArgoCD · GitHub Actions · CNCF 클라우드 네이티브 실습 및 발표 | `Kubernetes` `ArgoCD` `GitHub Actions` |
+| **[k8s-study](https://github.com/JungMK0720/k8s-study)** · **[argocd-practice](https://github.com/JungMK0720/argocd-practice)** | `기초 학습` | Kubernetes · ArgoCD · GitHub Actions 기본 개념 및 실습 기록 (기초 공부 중) | `Kubernetes` `ArgoCD` `GitHub Actions` |
 
-### 2) Real-Time Services &amp; 3D Web
+### 2) Web Games &amp; Interactive Prototypes
 | 프로젝트 | 유형 | 핵심 내용 | 주요 기술 |
 | --- | --- | --- | --- |
 | **Server Room Simulator** | `개인` | 100ms 틱 서버 기반 3D 서버실 장애 대응 시뮬레이터 (`537ms → 28.7ms`) | `Java` `Spring Boot` `PostgreSQL` `Three.js` |
 | **[Warhop](https://github.com/minkyu-k530/warhop-core)** | `실운영` | 가입자 262명 브라우저 멀티플레이어 게임 서버·DB 운영 및 Terraform 배포 | `JavaScript` `Supabase` `EC2` `Terraform` |
-| **[SKALA FPS](https://github.com/JungMK0720/skala-fps)** | `라이브 데모` | 빌드 없는 초경량 Three.js 멀티 3D FPS ([바로 플레이](https://jungmk0720.github.io/skala-fps/)) | `Three.js` `JavaScript` `WebGL` |
 | **[sk-portwise](https://github.com/minkyu-k530/sk-portwise)** | `SKALA` | SK 울산 액체부두 2D 관제 지도 + 3D 선박 입출항 시뮬레이션 | `JavaScript` `Three.js` `Node.js` |
 | **[demurrage-desk](https://github.com/minkyu-k530/demurrage-desk)** | `SKALA` | 브라우저 내 Python(Pyodide) 엔진으로 동작하는 체선료 계산 프로토타입 | `Pyodide` `Python` `JavaScript` |
-| **[rpg-taikoon](https://github.com/minkyu-k530/rpg-taikoon)** · **skalaRider** | `3D 실험` | 3D 방치형 노점 타이쿤 &amp; Java 21·Spring Boot 4 기반 3D 드리프트 레이싱 | `React` `Three.js` `Java 21` `Spring Boot` |
+| **[rpg-taikoon](https://github.com/minkyu-k530/rpg-taikoon)** | `3D 실험` | 판교 운중천 산책로 옆 분식 포장마차 잔잔한 3D 방치형 타이쿤 | `React` `Three.js` |
 
 ### 3) Fintech · Finance &amp; Performance Analysis
 | 프로젝트 | 유형 | 핵심 내용 | 주요 기술 |
@@ -150,11 +149,12 @@
 | **tradingBot** | `자동화` | 증권사 모의투자 Open API 기반 ETF 지정가 봇 (일손실 제한·킬스위치·재시도) | `Python` `Open API` `Logging` |
 | **[bank-api-practice](https://github.com/minkyu-k530/bank-api-practice)** | `백엔드` | 금융 계좌 시스템 계층별 직접 구현 실습 (동시성·트랜잭션) | `Java` `Gradle` `Docker Compose` |
 
-### 4) Web Products · Tools &amp; CS Foundations
+### 4) Web Products · Rapid Prototypes &amp; CS Foundations
 | 프로젝트 | 유형 | 핵심 내용 | 주요 기술 |
 | --- | --- | --- | --- |
-| **[Minkyu Labs](https://minkyulabs.com)** | `포트폴리오` | 실시간 백엔드·인프라 운영 아키텍처와 장애 대응 기록을 정리한 개인 허브 | `Web` `Architecture` `Docs` |
-| **[AdCheck (Y-ai)](https://github.com/JungMK0720/Y-ai)** | `메이커톤` | 영등포구 매장 협찬·광고 공개 정보 비교 MVP ([라이브 체험](https://jungmk0720.github.io/Y-ai/)) | `TypeScript` `React` `Search API` |
+| **[Minkyu Labs](https://minkyulabs.com)** | `포트폴리오` | 실시간 백엔드·운영 트러블슈팅 기록을 정리한 개인 프로젝트 허브 | `Web` `Architecture` `Docs` |
+| **[AdCheck (Y-ai)](https://github.com/JungMK0720/Y-ai)** | `Replit MVP` | **Replit으로 기획 기반 빠르게 프로토타이핑**한 영등포구 매장 협찬·광고 공개 정보 비교 MVP ([라이브 체험](https://jungmk0720.github.io/Y-ai/)) | `Replit` `TypeScript` `React` |
+| **[CNCF-Board](https://github.com/JungMK0720/CNCF-Board)** | `웹 실습` | CNCF 기말 발표용 단순 게시판 웹 프로젝트 | `JavaScript` `Web` |
 | **[discord-study-bot](https://github.com/JungMK0720/discord-study-bot)** | `자동화` | 2026 취업 스터디 출석·알림 자동화 디스코드 봇 | `Python` `Discord.py` |
 | **[windows-folder-icon-customizer](https://github.com/JungMK0720/windows-folder-icon-customizer)** | `유틸리티` | Windows 폴더 아이콘 일괄 커스터마이징 도구 | `Python` `Windows` |
 | **[mju-pipes-and-filters](https://github.com/JungMK0720/mju-pipes-and-filters)** · **[분산프로그래밍](https://github.com/JungMK0720/mju-distributed-programming-1)** | `CS 아키텍처` | Pipes-and-Filters 데이터 파이프라인 &amp; 분산 시스템 프로젝트 | `Java` `Architecture` `Distributed` |
@@ -163,26 +163,16 @@
 
 ---
 
-## SKALA 4th Milestone
-
-<details open>
-<summary><b>🏆 SK AI Leader Academy (SKALA) 4기 수료 (862시간) &amp; 2반 Key Player 수상</b></summary>
-<br>
-<p align="center">
-  <img alt="SKALA 4th Certificate and Key Player Award — Jung Minkyu (정민규)" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/skala-award-card.webp" width="92%">
-</p>
-</details>
-
----
-
 ## Tech Stack
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cpostgres%2Credis%2Ckubernetes%2Cdocker%2Caws%2Cterraform%2Cgithubactions%2Cprometheus%2Cgrafana%2Cts%2Creact%2Cthreejs&theme=dark">
-    <img alt="Java, Spring, Python, PostgreSQL, Redis, Kubernetes, Docker, AWS, Terraform, GitHub Actions, Prometheus, Grafana, TypeScript, React, Three.js" src="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cpostgres%2Credis%2Ckubernetes%2Cdocker%2Caws%2Cterraform%2Cgithubactions%2Cprometheus%2Cgrafana%2Cts%2Creact%2Cthreejs&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cpostgres%2Credis%2Cdocker%2Ckubernetes%2Caws%2Cterraform%2Cgithubactions%2Cprometheus%2Cgrafana%2Cts%2Creact%2Cthreejs&theme=dark">
+    <img alt="Java, Spring, Python, PostgreSQL, Redis, Docker, Kubernetes, AWS, Terraform, GitHub Actions, Prometheus, Grafana, TypeScript, React, Three.js" src="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cpostgres%2Credis%2Cdocker%2Ckubernetes%2Caws%2Cterraform%2Cgithubactions%2Cprometheus%2Cgrafana%2Cts%2Creact%2Cthreejs&theme=light">
   </picture>
 </p>
+
+<sub>Kubernetes 및 클라우드 인프라는 팀 프로젝트 배포를 경험하며 기초부터 꾸준히 학습하고 있습니다.</sub>
 
 ---
 
@@ -214,7 +204,6 @@
 - **Education** 명지대학교 응용소프트웨어전공 학사 (`2026.08`)
 - **Certifications** 정보처리기사 · 빅데이터분석기사 · SQLD · ADsP
 - **Awards**
-  - **Key Player 상 (내 동료가 뽑은 최고의 동료상)**, SKALA 4기 2반 (`2026.12`)
   - 컬쳐랜드 프리-미션 우수상 (3위 / 100명, `2026`)
   - 비즈니스 모델 경진대회 최우수상 — TrustBuilder (1위 / 27팀, `2026`)
   - 명지대 전공멘토단 최우수 활동상 (`2025`)
