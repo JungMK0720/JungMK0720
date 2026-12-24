@@ -266,7 +266,7 @@
 <table align="left">
   <tr>
     <td width="415" height="505" valign="top">
-      <h3>oh-my-auth</h3>
+      <h3>Jikim</h3>
       <p><b>Access control for bank staff.</b><br>Checks identity and permission on every request to customer data and the ledger, and keeps an audit trail.</p>
       <p>
 <img src="https://img.shields.io/badge/Status-In%20Development,%20Stage%201%20of%203-B45309?style=flat-square&labelColor=1E293B" alt="Status: In Development, stage 1 of 3">
@@ -293,7 +293,7 @@
 <table align="left">
   <tr>
     <td width="415" valign="top">
-      <h3><a href="https://github.com/oh-my-bank/frontend">OhMyBank</a></h3>
+      <h3><a href="https://github.com/chagok-bank/frontend">Chagok</a></h3>
       <p><b>A bank to learn banking on.</b><br>Virtual customers and virtual money, so nothing real is at stake.</p>
       <p>
 <img src="https://img.shields.io/badge/Status-In%20Development-B45309?style=flat-square&labelColor=1E293B" alt="Status: In Development">
@@ -311,10 +311,10 @@
       <ul>
         <li>Deposit, savings, loan repayment and DSR calculators that share one rule set.</li>
         <li>Simulated accounts on a ledger whose rows cannot be updated or deleted.</li>
-        <li>Staff sign-in through oh-my-auth is being wired in.</li>
+        <li>Staff sign-in through Jikim is being wired in.</li>
       </ul>
       <p>
-<a href="https://github.com/oh-my-bank/frontend"><img src="https://img.shields.io/badge/View%20Frontend%20Repo-334155?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View OhMyBank frontend repository on GitHub"></a>
+<a href="https://github.com/chagok-bank/frontend"><img src="https://img.shields.io/badge/View%20Frontend%20Repo-334155?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View Chagok frontend repository on GitHub"></a>
       </p>
     </td>
   </tr>
@@ -323,7 +323,7 @@
 <table align="left">
   <tr>
     <td width="415" valign="top">
-      <h3><a href="https://github.com/oh-my-finance/omf-frontend">FinMATE</a></h3>
+      <h3><a href="https://github.com/naran-finance/naran-frontend">Naran</a></h3>
       <p><b>Learn investing, from how brokerages work up to derivatives.</b><br>Lessons, a glossary and mock trading, driven by a deterministic rule engine.</p>
       <p>
 <img src="https://img.shields.io/badge/Status-In%20Development-B45309?style=flat-square&labelColor=1E293B" alt="Status: In Development">
@@ -343,10 +343,10 @@
       <ul>
         <li>Rules, not a black box: the same answer comes back for the same input.</li>
         <li>A Python quant batch handles point-in-time data, triple-barrier labels and purged K-fold.</li>
-        <li>Grew into a finance suite with OhMyBank, CapiMATE and CardMATE.</li>
+        <li>Grew into a finance suite with Chagok, CapiMATE and CardMATE.</li>
       </ul>
       <p>
-<a href="https://github.com/oh-my-finance/omf-frontend"><img src="https://img.shields.io/badge/View%20Frontend%20Repo-334155?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View FinMATE frontend repository on GitHub"></a>
+<a href="https://github.com/naran-finance/naran-frontend"><img src="https://img.shields.io/badge/View%20Frontend%20Repo-334155?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View Naran frontend repository on GitHub"></a>
       </p>
     </td>
   </tr>
@@ -380,10 +380,10 @@
 <br clear="all">
 
 <details>
-<summary><b>Screens: FinMATE and PlantGuard AI</b></summary>
+<summary><b>Screens: Naran and PlantGuard AI</b></summary>
 <br>
 <p align="center">
-  <img alt="FinMATE home screen with the beginner course and a term search box" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/finmate.webp" width="413">
+  <img alt="Naran investing roadmap, six steps from financial basics to derivatives" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/naran.webp" width="413">
   <img alt="PlantGuard AI status screen ranking machines to check first, with sensor evidence for one alert" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/plantguard.webp" width="413">
 </p>
 </details>
@@ -444,7 +444,7 @@
 - **[Seoul Bike Rebalancing](https://github.com/minkyu-k530/skala_seoul_bike)** <img src="https://img.shields.io/badge/SKALA%20Capstone-475569?style=flat-square" alt="SKALA Capstone"><br>Public bike rebalancing optimization with OR-Tools, RAG over MCP and an AI agent
 - **[SKALA Agile MSA](https://github.com/minkyu-k530/SKALA-Agile-MSA)** <img src="https://img.shields.io/badge/Team%20Project-475569?style=flat-square" alt="Team Project"><br>Agile MSA team project and ML serving pipeline, built with AI-assisted development
 - **[k8s-study](https://github.com/JungMK0720/k8s-study)**, **[argocd-practice](https://github.com/JungMK0720/argocd-practice)** <img src="https://img.shields.io/badge/Fundamentals-475569?style=flat-square" alt="Fundamentals"><br>Ongoing study notes and exercises for Kubernetes, ArgoCD and GitHub Actions
-- **[CapiMATE](https://github.com/oh-my-capital/frontend)**, **CardMATE** <img src="https://img.shields.io/badge/Finance%20Suite-0F766E?style=flat-square" alt="Finance Suite"><br>Capital and card domains of the finance suite that started with FinMATE
+- **[CapiMATE](https://github.com/capimate-app/frontend)**, **CardMATE** <img src="https://img.shields.io/badge/Finance%20Suite-0F766E?style=flat-square" alt="Finance Suite"><br>Capital and card domains of the finance suite that started with Naran
 - **[compare-stock](https://github.com/minkyu-k530/compare-stock)** <img src="https://img.shields.io/badge/Performance-0369A1?style=flat-square" alt="Performance"><br>Compares perceived latency of stock trading apps by analyzing traffic without decrypting it
 - **tradingBot** <img src="https://img.shields.io/badge/Automation-0369A1?style=flat-square" alt="Automation"><br>ETF paper-trading bot on a broker Open API with limit orders, a daily loss stop and a kill switch
 - **[bank-api-practice](https://github.com/minkyu-k530/bank-api-practice)** <img src="https://img.shields.io/badge/Backend%20Practice-475569?style=flat-square" alt="Backend Practice"><br>Layered banking account system focused on transactions and concurrency
