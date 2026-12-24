@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="100%" role="img" aria-label="Free Windows apps, built in the open. No account, no ads, no telemetry. If one of them makes your desktop nicer, a star helps the next person find it.">
+  <title>Free Windows apps, built in the open. No account, no ads, no telemetry. If one of them makes your desktop nicer, a star helps the next person find it.</title>
+  <defs>
+    <clipPath id="clip-star-light"><rect width="1200" height="132" rx="22"/></clipPath>
+    <radialGradient id="glow-star-light" cx="18%" cy="12%" r="65%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#clip-star-light)" font-family="'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif">
+    <rect width="1200" height="132" rx="22" fill="#F6F8FB"/>
+    <rect x="0" y="0" width="1200" height="132" fill="url(#glow-star-light)"/>
+    <rect x="40" y="28" width="124" height="26" rx="13" fill="#FFF7E6" stroke="#FCD9A0" stroke-width="1"/><path d="M57,35 L58.48,38.96 L62.71,39.15 L59.4,41.78 L60.53,45.85 L57,43.52 L53.47,45.85 L54.6,41.78 L51.29,39.15 L55.52,38.96 Z" fill="#D97706"><animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/></path><text x="70" y="45.5" font-size="11.5" font-weight="700" fill="#D97706" font-family="'Consolas', 'SFMono-Regular', 'Menlo', monospace" letter-spacing="0.8">OPEN SOURCE</text>
+    <text x="40" y="86" font-size="28" font-weight="800" fill="#0F172A" letter-spacing="-0.5">Free Windows apps, built in the open</text>
+    <text x="40" y="111" font-size="14" font-weight="400" fill="#64748B">No account, no ads, no telemetry. If one of them makes your desktop nicer, a star helps the next person find it.</text>
+    <rect x="968" y="44" width="192" height="44" rx="22" fill="#FFF7E6" stroke="#FCD9A0" stroke-width="1"/>
+    <path d="M993,57 L995.22,62.94 L1001.56,63.22 L996.59,67.17 L998.29,73.28 L993,69.78 L987.71,73.28 L989.41,67.17 L984.44,63.22 L990.78,62.94 Z" fill="#D97706" opacity="0.28"><animate attributeName="opacity" values="1;0.28" dur="1.8s" repeatCount="indefinite"/></path>
+    <text x="1012" y="71.5" font-size="15" font-weight="700" fill="#D97706">Give it a star</text>
+    <path d="M860,28 L861.48,31.96 L865.71,32.15 L862.4,34.78 L863.53,38.85 L860,36.52 L856.47,38.85 L857.6,34.78 L854.29,32.15 L858.52,31.96 Z" fill="#D97706" opacity="0.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="0s" repeatCount="indefinite"/></path><path d="M912,92 L912.99,94.64 L915.8,94.76 L913.6,96.52 L914.35,99.24 L912,97.68 L909.65,99.24 L910.4,96.52 L908.2,94.76 L911.01,94.64 Z" fill="#D97706" opacity="0.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="0.7s" repeatCount="indefinite"/></path><path d="M822,79 L823.23,82.3 L826.76,82.45 L824,84.65 L824.94,88.05 L822,86.1 L819.06,88.05 L820,84.65 L817.24,82.45 L820.77,82.3 Z" fill="#D97706" opacity="0.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="1.4s" repeatCount="indefinite"/></path><path d="M760,36.5 L760.86,38.81 L763.33,38.92 L761.4,40.45 L762.06,42.83 L760,41.47 L757.94,42.83 L758.6,40.45 L756.67,38.92 L759.14,38.81 Z" fill="#D97706" opacity="0.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="2.1s" repeatCount="indefinite"/></path><path d="M938,47 L938.74,48.98 L940.85,49.07 L939.2,50.39 L939.76,52.43 L938,51.26 L936.24,52.43 L936.8,50.39 L935.15,49.07 L937.26,48.98 Z" fill="#D97706" opacity="0.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="1.1s" repeatCount="indefinite"/></path>
+
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="131" rx="22" fill="none" stroke="#D8E0EC" stroke-width="1"/>
+</svg>

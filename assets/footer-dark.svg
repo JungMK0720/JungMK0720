@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="100%" role="img" aria-label="Thanks for stopping by">
+  <title>Thanks for stopping by</title>
+  <defs>
+    <clipPath id="clip-footer-dark"><rect width="1200" height="104" rx="22"/></clipPath>
+    <radialGradient id="glow-footer-dark" cx="18%" cy="12%" r="65%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#clip-footer-dark)" font-family="'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif">
+    <rect width="1200" height="104" rx="22" fill="#0B0F17"/>
+    <rect x="0" y="0" width="1200" height="104" fill="url(#glow-footer-dark)"/>
+    <path d="M -1200 78 q 150 -10 300 0 t 300 0 q 150 -10 300 0 t 300 0 q 150 -10 300 0 t 300 0 q 150 -10 300 0 t 300 0 q 150 -10 300 0 t 300 0 q 150 -10 300 0 t 300 0 q 150 -10 300 0 t 300 0 q 150 -10 300 0 t 300 0 q 150 -10 300 0 t 300 0 q 150 -10 300 0 t 300 0 q 150 -10 300 0 t 300 0 q 150 -10 300 0 t 300 0 V 104 H -1200 Z" fill="#58A6FF" opacity="0.07"><animateTransform attributeName="transform" type="translate" values="0 0;600 0;0 0" dur="14s" repeatCount="indefinite"/></path><path d="M -1200 88 q 150 -7 300 0 t 300 0 q 150 -7 300 0 t 300 0 q 150 -7 300 0 t 300 0 q 150 -7 300 0 t 300 0 q 150 -7 300 0 t 300 0 q 150 -7 300 0 t 300 0 q 150 -7 300 0 t 300 0 q 150 -7 300 0 t 300 0 q 150 -7 300 0 t 300 0 q 150 -7 300 0 t 300 0 q 150 -7 300 0 t 300 0 q 150 -7 300 0 t 300 0 V 104 H -1200 Z" fill="#58A6FF" opacity="0.09"><animateTransform attributeName="transform" type="translate" values="0 0;600 0;0 0" dur="9s" repeatCount="indefinite"/></path>
+    <text x="600" y="46" font-size="22" font-weight="800" fill="#F3F6FC" text-anchor="middle">Thanks for stopping by</text>
+    <text x="600" y="72" font-size="13.5" font-weight="400" fill="#7A899E" text-anchor="middle">Cards refresh nightly. Stars, issues and pull requests are always welcome.</text>
+    <path d="M380,32 L381.48,35.96 L385.71,36.15 L382.4,38.78 L383.53,42.85 L380,40.52 L376.47,42.85 L377.6,38.78 L374.29,36.15 L378.52,35.96 Z" fill="#F2C14E" opacity="0.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="0s" repeatCount="indefinite"/></path><path d="M820,32 L821.48,35.96 L825.71,36.15 L822.4,38.78 L823.53,42.85 L820,40.52 L816.47,42.85 L817.6,38.78 L814.29,36.15 L818.52,35.96 Z" fill="#F2C14E" opacity="0.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="1.1s" repeatCount="indefinite"/></path><path d="M330,62.5 L330.86,64.81 L333.33,64.92 L331.4,66.45 L332.06,68.83 L330,67.47 L327.94,68.83 L328.6,66.45 L326.67,64.92 L329.14,64.81 Z" fill="#F2C14E" opacity="0.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="1.9s" repeatCount="indefinite"/></path><path d="M870,62.5 L870.86,64.81 L873.33,64.92 L871.4,66.45 L872.06,68.83 L870,67.47 L867.94,68.83 L868.6,66.45 L866.67,64.92 L869.14,64.81 Z" fill="#F2C14E" opacity="0.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="0.6s" repeatCount="indefinite"/></path>
+
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="103" rx="22" fill="none" stroke="#212B3B" stroke-width="1"/>
+</svg>

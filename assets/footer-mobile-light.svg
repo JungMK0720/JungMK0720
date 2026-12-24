@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 138" width="100%" role="img" aria-label="Thanks for stopping by">
+  <title>Thanks for stopping by</title>
+  <defs>
+    <clipPath id="clip-footer-m-light"><rect width="420" height="138" rx="22"/></clipPath>
+    <radialGradient id="glow-footer-m-light" cx="18%" cy="12%" r="65%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#clip-footer-m-light)" font-family="'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif">
+    <rect width="420" height="138" rx="22" fill="#F6F8FB"/>
+    <rect x="0" y="0" width="420" height="138" fill="url(#glow-footer-m-light)"/>
+    <path d="M -420 112 q 52.5 -10 105 0 t 105 0 q 52.5 -10 105 0 t 105 0 q 52.5 -10 105 0 t 105 0 q 52.5 -10 105 0 t 105 0 q 52.5 -10 105 0 t 105 0 q 52.5 -10 105 0 t 105 0 q 52.5 -10 105 0 t 105 0 q 52.5 -10 105 0 t 105 0 q 52.5 -10 105 0 t 105 0 q 52.5 -10 105 0 t 105 0 q 52.5 -10 105 0 t 105 0 q 52.5 -10 105 0 t 105 0 V 138 H -420 Z" fill="#2563EB" opacity="0.07"><animateTransform attributeName="transform" type="translate" values="0 0;210 0;0 0" dur="14s" repeatCount="indefinite"/></path><path d="M -420 122 q 52.5 -7 105 0 t 105 0 q 52.5 -7 105 0 t 105 0 q 52.5 -7 105 0 t 105 0 q 52.5 -7 105 0 t 105 0 q 52.5 -7 105 0 t 105 0 q 52.5 -7 105 0 t 105 0 q 52.5 -7 105 0 t 105 0 q 52.5 -7 105 0 t 105 0 q 52.5 -7 105 0 t 105 0 q 52.5 -7 105 0 t 105 0 q 52.5 -7 105 0 t 105 0 q 52.5 -7 105 0 t 105 0 V 138 H -420 Z" fill="#2563EB" opacity="0.09"><animateTransform attributeName="transform" type="translate" values="0 0;210 0;0 0" dur="9s" repeatCount="indefinite"/></path>
+    <text x="210" y="44" font-size="20" font-weight="800" fill="#0F172A" text-anchor="middle">Thanks for stopping by</text>
+    <text x="210" y="70" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="middle">Cards refresh nightly.</text>
+    <text x="210" y="88" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="middle">Stars and issues are welcome.</text>
+    <path d="M44,31 L45.23,34.3 L48.76,34.45 L46,36.65 L46.94,40.05 L44,38.1 L41.06,40.05 L42,36.65 L39.24,34.45 L42.77,34.3 Z" fill="#D97706" opacity="0.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="0s" repeatCount="indefinite"/></path><path d="M376,35 L377.23,38.3 L380.76,38.45 L378,40.65 L378.94,44.05 L376,42.1 L373.06,44.05 L374,40.65 L371.24,38.45 L374.77,38.3 Z" fill="#D97706" opacity="0.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="1.2s" repeatCount="indefinite"/></path>
+
+  </g>
+  <rect x="0.5" y="0.5" width="419" height="137" rx="22" fill="none" stroke="#D8E0EC" stroke-width="1"/>
+</svg>
