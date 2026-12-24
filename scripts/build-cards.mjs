@@ -5,6 +5,7 @@
 //   node scripts/build-cards.mjs [out dir]
 //
 // Needs the gh CLI with a token (GH_TOKEN in Actions). Writes calendar-*.svg,
+// calendar-mobile-*.svg (the last few months, for phone-width screens),
 // stats-*.svg, recent-*.svg, boj.json (a shields.io endpoint for the Baekjoon
 // badge) and data.json. If LeetCode or solved.ac can't be reached, the numbers
 // from the previous run (PREV_DATA=path/to/data.json) are reused.
@@ -190,19 +191,30 @@ ${body}
 
 // ---------------------------------------------------------------- 1. calendar
 
-function calendarCard(theme, d) {
+// The narrow version keeps the cells the same size and shows only the latest
+// weeks, so the squares stay readable on a phone instead of shrinking to dots.
+const NARROW_WEEKS = 22;
+
+function calendarCard(theme, d, narrow = false) {
   const t = THEMES[theme];
-  const W = 832, H = 204, cell = 11, step = 14, ox = 52, oy = 68;
+  const H = 204, cell = 11, step = 14, oy = 68;
+  const weeks = narrow ? Math.min(NARROW_WEEKS, d.grid.length) : d.grid.length;
+  const skip = d.grid.length - weeks;
+  const grid = d.grid.slice(skip);
+  const months = d.months.map((m) => ({ ...m, col: m.col - skip })).filter((m) => m.col >= 0);
+  const ox = narrow ? 46 : 52;
+  const W = narrow ? ox + weeks * step + 18 : 832;
+  const right = W - 20;
   let b = "";
-  b += T(20, 34, "Contributions in the last year", 15, t.ink, 'font-weight="600"');
-  b += T(812, 34, `${num(d.total)} across ${USERS.length} accounts`, 12, t.muted, 'text-anchor="end"');
+  b += T(20, 34, narrow ? `Last ${weeks} weeks` : "Contributions in the last year", 15, t.ink, 'font-weight="600"');
+  b += T(right, 34, narrow ? `${num(d.total)} in 12 months` : `${num(d.total)} across ${USERS.length} accounts`, 12, t.muted, 'text-anchor="end"');
   for (const [r, lab] of [[1, "Mon"], [3, "Wed"], [5, "Fri"]]) b += T(20, oy + r * step + 9, lab, 10, t.muted);
-  for (const m of d.months) b += T(ox + m.col * step, 60, m.label, 10, t.muted);
+  for (const m of months) b += T(ox + m.col * step, 60, m.label, 10, t.muted);
   let css = `.c { transform-box: fill-box; transform-origin: center; animation: wave 9s ease-in-out infinite; }
 @keyframes wave { 0%, 10%, 100% { transform: scale(1); } 5% { transform: scale(.5); } }
 .now { animation: now 1.8s ease-in-out infinite; }
 @keyframes now { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }`;
-  d.grid.forEach((col, ci) => {
+  grid.forEach((col, ci) => {
     css += `\n.k${ci} .c { animation-delay: ${(1.6 + ci * 0.03).toFixed(2)}s; }`;
     b += `<g class="in k${ci}" style="animation-delay:${ci * 14}ms">`;
     col.forEach((day, ri) => {
@@ -211,11 +223,12 @@ function calendarCard(theme, d) {
     });
     b += `</g>`;
   });
-  const last = d.grid.length - 1, lr = d.grid[last].findLastIndex((x) => x);
+  const last = grid.length - 1, lr = grid[last].findLastIndex((x) => x);
   b += `<rect class="now" x="${ox + last * step - 2}" y="${oy + lr * step - 2}" width="${cell + 4}" height="${cell + 4}" rx="4" fill="none" stroke="${t.accent}" stroke-width="1.5"/>`;
-  const note = d.restricted > 0 ? "Both accounts combined, private contributions included, redrawn every night" : "Both accounts combined, redrawn every night";
+  const note = narrow ? "Both accounts, redrawn nightly"
+    : d.restricted > 0 ? "Both accounts combined, private contributions included, redrawn every night" : "Both accounts combined, redrawn every night";
   b += T(20, 190, note, 10.5, t.faint);
-  const lx = 812 - 5 * step - 28;
+  const lx = right - 5 * step - 28;
   b += T(lx - 6, 190, "Less", 10, t.muted, 'text-anchor="end"');
   t.scale.forEach((c, i) => { b += `<rect x="${lx + i * step}" y="181" width="${cell}" height="${cell}" rx="2.5" fill="${c}"/>`; });
   b += T(lx + 5 * step + 2, 190, "More", 10, t.muted);
@@ -365,6 +378,7 @@ const data = assemble(users, leet, now);
 mkdirSync(OUT, { recursive: true });
 for (const theme of Object.keys(THEMES)) {
   writeFileSync(join(OUT, `calendar-${theme}.svg`), calendarCard(theme, data));
+  writeFileSync(join(OUT, `calendar-mobile-${theme}.svg`), calendarCard(theme, data, true));
   writeFileSync(join(OUT, `stats-${theme}.svg`), statsCard(theme, data));
   writeFileSync(join(OUT, `recent-${theme}.svg`), recentCard(theme, data));
 }
