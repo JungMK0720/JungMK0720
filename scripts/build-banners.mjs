@@ -51,7 +51,7 @@ const content = {
   tiles: [
     { kind: "bar", label: "TICK LATENCY", context: "100 PLAYERS", value: "28.7ms", badge: "-94.6%",
       sub: "Server Room Simulator (537ms → 28.7ms)", subNarrow: "537ms → 28.7ms" },
-    { kind: "live", label: "LIVE SERVICE", context: "WARHOP", value: "262", badge: "LIVE",
+    { kind: "live", label: "LIVE SERVICE", context: "WARHOP", value: "281", badge: "LIVE",
       sub: "Sign-ups on Cloudflare Pages + EC2", subNarrow: "Warhop sign-ups" },
     { kind: "stars", label: "OPEN SOURCE", context: "DEC 2026", value: "2 Apps", badge: "GPL-3.0",
       sub: "PawMill v1.0 and Decorate Folder v2.0", subNarrow: "PawMill, Decorate Folder" },

@@ -170,7 +170,7 @@
 <img src="https://img.shields.io/badge/Platform-Web%20Browser-334155?style=flat-square&labelColor=1E293B" alt="Platform: Web browser">
 <img src="https://img.shields.io/badge/Kind-Multiplayer%20FPS-334155?style=flat-square&labelColor=1E293B" alt="Kind: Multiplayer FPS">
 <img src="https://img.shields.io/badge/Players-Up%20to%2016-334155?style=flat-square&labelColor=1E293B" alt="Players: Up to 16">
-<img src="https://img.shields.io/badge/Signups-262-334155?style=flat-square&labelColor=1E293B" alt="Signups: 262">
+<img src="https://img.shields.io/badge/Signups-281-334155?style=flat-square&labelColor=1E293B" alt="Signups: 281">
       </p>
       <p>
 <img src="https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript">
@@ -399,8 +399,8 @@
 </p>
 
 <p>
-  <b>Berth operations and demurrage optimization AI console.</b>
-  Real-time berth scheduling for the Ulsan liquid cargo terminal under gale and on-site constraints, plus AI charter-party review, claim dispute briefing and counter-claim email drafting.
+  <b>An AI service that cuts the cost of ships waiting at port.</b>
+  It plans berth schedules under weather and on-site constraints, and drafts reports and emails for the operators.
 </p>
 
 <p align="center">
@@ -449,7 +449,7 @@
 - **tradingBot** <img src="https://img.shields.io/badge/Automation-0369A1?style=flat-square" alt="Automation"><br>ETF paper-trading bot on a broker Open API with limit orders, a daily loss stop and a kill switch
 - **[bank-api-practice](https://github.com/minkyu-k530/bank-api-practice)** <img src="https://img.shields.io/badge/Backend%20Practice-475569?style=flat-square" alt="Backend Practice"><br>Layered banking account system focused on transactions and concurrency
 - **[AdCheck (Y-ai)](https://github.com/JungMK0720/Y-ai)** <img src="https://img.shields.io/badge/Rapid%20MVP-0369A1?style=flat-square" alt="Rapid MVP"><br>Planning-driven MVP that compares public sponsorship and ad signals ([live demo](https://jungmk0720.github.io/Y-ai/))
-- **[sk-portwise](https://github.com/minkyu-k530/sk-portwise)** <img src="https://img.shields.io/badge/SKALA%20Prototype-475569?style=flat-square" alt="SKALA Prototype"><br>2D operations map and 3D vessel berthing simulation for a liquid cargo terminal
+- **[sk-portwise](https://github.com/minkyu-k530/sk-portwise)** <img src="https://img.shields.io/badge/SKALA%20Prototype-475569?style=flat-square" alt="SKALA Prototype"><br>2D operations map and 3D vessel berthing simulation for a port terminal
 - **[demurrage-desk](https://github.com/minkyu-k530/demurrage-desk)** <img src="https://img.shields.io/badge/SKALA%20Prototype-475569?style=flat-square" alt="SKALA Prototype"><br>Maritime demurrage prototype that runs a Python engine in the browser with Pyodide
 - **[rpg-taikoon](https://github.com/minkyu-k530/rpg-taikoon)** <img src="https://img.shields.io/badge/3D%20Experiment-6D28D9?style=flat-square" alt="3D Experiment"><br>Relaxed 3D street-food stall idle tycoon set along the Unjungcheon stream in Pangyo
 - **Warhop: Last Seoul** <img src="https://img.shields.io/badge/Roblox%2C%20In%20Development-6D28D9?style=flat-square" alt="Roblox, In Development"><br>Warhop's zombie horde mode rebuilt for Roblox in Luau with Rojo
