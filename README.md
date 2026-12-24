@@ -293,7 +293,7 @@
 <table align="left">
   <tr>
     <td width="415" valign="top">
-      <h3><a href="https://github.com/chagok-bank/frontend">Chagok</a></h3>
+      <h3><a href="https://github.com/mybank-service/frontend">MyBank</a></h3>
       <p><b>A bank to learn banking on.</b><br>Virtual customers and virtual money, so nothing real is at stake.</p>
       <p>
 <img src="https://img.shields.io/badge/Status-In%20Development-B45309?style=flat-square&labelColor=1E293B" alt="Status: In Development">
@@ -314,7 +314,7 @@
         <li>Staff sign-in through Jikim is being wired in.</li>
       </ul>
       <p>
-<a href="https://github.com/chagok-bank/frontend"><img src="https://img.shields.io/badge/View%20Frontend%20Repo-334155?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View Chagok frontend repository on GitHub"></a>
+<a href="https://github.com/mybank-service/frontend"><img src="https://img.shields.io/badge/View%20Frontend%20Repo-334155?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View MyBank frontend repository on GitHub"></a>
       </p>
     </td>
   </tr>
@@ -343,7 +343,7 @@
       <ul>
         <li>Rules, not a black box: the same answer comes back for the same input.</li>
         <li>A Python quant batch handles point-in-time data, triple-barrier labels and purged K-fold.</li>
-        <li>Grew into a finance suite with Chagok, CapiMATE and CardMATE.</li>
+        <li>Grew into a finance suite with MyBank, EasyCapital and BestCard.</li>
       </ul>
       <p>
 <a href="https://github.com/naran-finance/naran-frontend"><img src="https://img.shields.io/badge/View%20Frontend%20Repo-334155?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View Naran frontend repository on GitHub"></a>
@@ -444,7 +444,7 @@
 - **[Seoul Bike Rebalancing](https://github.com/minkyu-k530/skala_seoul_bike)** <img src="https://img.shields.io/badge/SKALA%20Capstone-475569?style=flat-square" alt="SKALA Capstone"><br>Public bike rebalancing optimization with OR-Tools, RAG over MCP and an AI agent
 - **[SKALA Agile MSA](https://github.com/minkyu-k530/SKALA-Agile-MSA)** <img src="https://img.shields.io/badge/Team%20Project-475569?style=flat-square" alt="Team Project"><br>Agile MSA team project and ML serving pipeline, built with AI-assisted development
 - **[k8s-study](https://github.com/JungMK0720/k8s-study)**, **[argocd-practice](https://github.com/JungMK0720/argocd-practice)** <img src="https://img.shields.io/badge/Fundamentals-475569?style=flat-square" alt="Fundamentals"><br>Ongoing study notes and exercises for Kubernetes, ArgoCD and GitHub Actions
-- **[CapiMATE](https://github.com/capimate-app/frontend)**, **CardMATE** <img src="https://img.shields.io/badge/Finance%20Suite-0F766E?style=flat-square" alt="Finance Suite"><br>Capital and card domains of the finance suite that started with Naran
+- **[EasyCapital](https://github.com/easycapital-service/frontend)**, **BestCard** <img src="https://img.shields.io/badge/Finance%20Suite-0F766E?style=flat-square" alt="Finance Suite"><br>Capital and card domains of the finance suite that started with Naran
 - **[compare-stock](https://github.com/minkyu-k530/compare-stock)** <img src="https://img.shields.io/badge/Performance-0369A1?style=flat-square" alt="Performance"><br>Compares perceived latency of stock trading apps by analyzing traffic without decrypting it
 - **tradingBot** <img src="https://img.shields.io/badge/Automation-0369A1?style=flat-square" alt="Automation"><br>ETF paper-trading bot on a broker Open API with limit orders, a daily loss stop and a kill switch
 - **[bank-api-practice](https://github.com/minkyu-k530/bank-api-practice)** <img src="https://img.shields.io/badge/Backend%20Practice-475569?style=flat-square" alt="Backend Practice"><br>Layered banking account system focused on transactions and concurrency
