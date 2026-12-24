@@ -8,12 +8,13 @@
 </p>
 
 <p align="center">
-<a href="https://minkyulabs.com"><img src="https://img.shields.io/badge/Website-Minkyu%20Labs-1D4ED8?style=flat-square&labelColor=1E293B" alt="Minkyu Labs website"></a>
-<a href="https://jungminkyu.netlify.app/%EC%A0%95%EB%AF%BC%EA%B7%9C_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf"><img src="https://img.shields.io/badge/Portfolio-PDF-B91C1C?style=flat-square&labelColor=1E293B" alt="Portfolio PDF"></a>
-<a href="https://leetcode.com/u/MKJung/"><img src="https://img.shields.io/badge/LeetCode-MKJung-D97706?style=flat-square&labelColor=1E293B&logo=leetcode&logoColor=FFFFFF" alt="LeetCode profile MKJung"></a>
-<a href="https://solved.ac/u/k5until30"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FJungMK0720%2FJungMK0720%2Foutput%2Fboj.json&style=flat-square" alt="Baekjoon solved.ac tier"></a>
-<a href="https://github.com/minkyu-k530"><img src="https://img.shields.io/badge/SKALA%20Archive-minkyu--k530-334155?style=flat-square&labelColor=1E293B&logo=github&logoColor=FFFFFF" alt="SKALA coursework archive on GitHub"></a>
-<img src="https://img.shields.io/github/followers/JungMK0720?style=flat-square&label=Followers&labelColor=1E293B&color=15803D&logo=github&logoColor=FFFFFF" alt="GitHub followers for JungMK0720">
+<a href="https://minkyulabs.com"><picture><source media="(max-width: 840px)" srcset="https://img.shields.io/badge/Minkyu%20Labs-1D4ED8?style=flat-square"><img src="https://img.shields.io/badge/Website-Minkyu%20Labs-1D4ED8?style=flat-square&labelColor=1E293B" alt="Minkyu Labs website"></picture></a>
+<a href="https://jungminkyu.netlify.app/%EC%A0%95%EB%AF%BC%EA%B7%9C_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf"><picture><source media="(max-width: 840px)" srcset="https://img.shields.io/badge/Portfolio-PDF-B91C1C?style=flat-square&labelColor=1E293B"><img src="https://img.shields.io/badge/Portfolio-PDF-B91C1C?style=flat-square&labelColor=1E293B" alt="Portfolio PDF"></picture></a>
+<a href="https://github.com/minkyu-k530"><picture><source media="(max-width: 840px)" srcset="https://img.shields.io/badge/SKALA-Archive-334155?style=flat-square&labelColor=1E293B"><img src="https://img.shields.io/badge/SKALA%20Archive-minkyu--k530-334155?style=flat-square&labelColor=1E293B&logo=github&logoColor=FFFFFF" alt="SKALA coursework archive on GitHub"></picture></a>
+<br>
+<a href="https://leetcode.com/u/MKJung/"><picture><source media="(max-width: 840px)" srcset="https://img.shields.io/badge/LeetCode-D97706?style=flat-square&logo=leetcode&logoColor=FFFFFF"><img src="https://img.shields.io/badge/LeetCode-MKJung-D97706?style=flat-square&labelColor=1E293B&logo=leetcode&logoColor=FFFFFF" alt="LeetCode profile MKJung"></picture></a>
+<a href="https://solved.ac/u/k5until30"><picture><source media="(max-width: 840px)" srcset="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FJungMK0720%2FJungMK0720%2Foutput%2Fboj-short.json&style=flat-square"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FJungMK0720%2FJungMK0720%2Foutput%2Fboj.json&style=flat-square" alt="Baekjoon solved.ac tier"></picture></a>
+<picture><source media="(max-width: 840px)" srcset="https://img.shields.io/github/followers/JungMK0720?style=flat-square&label=Followers&labelColor=1E293B&color=15803D"><img src="https://img.shields.io/github/followers/JungMK0720?style=flat-square&label=Followers&labelColor=1E293B&color=15803D&logo=github&logoColor=FFFFFF" alt="GitHub followers for JungMK0720"></picture>
 </p>
 
 <p align="center">

@@ -6,8 +6,8 @@
 //
 // Needs the gh CLI with a token (GH_TOKEN in Actions). Writes calendar-*.svg,
 // calendar-mobile-*.svg (the last few months, for phone-width screens),
-// stats-*.svg, recent-*.svg, boj.json (a shields.io endpoint for the Baekjoon
-// badge) and data.json. If LeetCode or solved.ac can't be reached, the numbers
+// stats-*.svg, recent-*.svg, boj.json and boj-short.json (shields.io endpoints
+// for the Baekjoon badge, wide and phone-width) and data.json. If LeetCode or solved.ac can't be reached, the numbers
 // from the previous run (PREV_DATA=path/to/data.json) are reused.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -134,11 +134,12 @@ async function baekjoon(user) {
 // The Baekjoon mark (a slash and a pair of angle brackets), drawn in white.
 const BOJ_LOGO = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="square"><path d="M6.2 3.5 4.4 20.5"/><path d="M13.4 6.5 8.4 12l5 5.5"/><path d="m16.4 6.5 5 5.5-5 5.5"/></svg>`;
 
-function bojBadge(b) {
-  const base = { schemaVersion: 1, label: "Baekjoon", logoSvg: BOJ_LOGO, cacheSeconds: 21600 };
+// `short` is the phone-width version of the badge: a three-letter label and the tier alone.
+function bojBadge(b, short = false) {
+  const base = { schemaVersion: 1, label: short ? "BOJ" : "Baekjoon", labelColor: "1E293B", logoSvg: BOJ_LOGO, cacheSeconds: 21600 };
   if (!b) return { ...base, message: BOJ_USER, color: "002968" };
   const t = bojTier(b.rating);
-  return { ...base, message: `${t.name}, ${num(b.solved)} solved`, color: t.color.slice(1) };
+  return { ...base, message: short ? t.name : `${t.name}, ${num(b.solved)} solved`, color: t.color.slice(1) };
 }
 
 // ---------------------------------------------------------------- text helpers
@@ -383,6 +384,7 @@ for (const theme of Object.keys(THEMES)) {
   writeFileSync(join(OUT, `recent-${theme}.svg`), recentCard(theme, data));
 }
 writeFileSync(join(OUT, "boj.json"), JSON.stringify(bojBadge(boj), null, 2) + "\n");
+writeFileSync(join(OUT, "boj-short.json"), JSON.stringify(bojBadge(boj, true), null, 2) + "\n");
 writeFileSync(join(OUT, "data.json"), JSON.stringify({
   generatedAt: now.toISOString(),
   window: { from: from.toISOString().slice(0, 10), to: now.toISOString().slice(0, 10) },
