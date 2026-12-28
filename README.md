@@ -51,52 +51,40 @@ PawMill and Decorate Folder are both GPL-3.0. Bug reports, translations, and new
 
 ### [PawMill](https://github.com/JungMK0720/PawMill)
 
-<p>
-<img src="https://img.shields.io/badge/Status-Released-0F766E?style=flat-square&labelColor=2D333B" alt="Status: Released">
-<img src="https://img.shields.io/badge/Platform-Windows%2011-57606A?style=flat-square&labelColor=2D333B" alt="Platform: Windows 11">
-<img src="https://img.shields.io/badge/License-GPL--3.0-57606A?style=flat-square&labelColor=2D333B" alt="License: GPL-3.0">
-<img src="https://img.shields.io/badge/Kind-Open%20Source-57606A?style=flat-square&labelColor=2D333B" alt="Kind: Open Source">
-<img src="https://img.shields.io/badge/UI-KO,%20EN,%20JA,%20ZH-57606A?style=flat-square&labelColor=2D333B" alt="UI languages: Korean, English, Japanese, Chinese">
-<br>
-<img src="https://img.shields.io/github/v/release/JungMK0720/PawMill?style=flat-square&label=Release&labelColor=2D333B&color=0F766E" alt="PawMill latest release">
-<img src="https://img.shields.io/github/downloads/JungMK0720/PawMill/pawmill.exe?style=flat-square&label=Downloads&labelColor=2D333B&color=0F766E" alt="PawMill app downloads">
-<img src="https://img.shields.io/github/stars/JungMK0720/PawMill?style=flat-square&label=Stars&labelColor=2D333B&color=0F766E" alt="PawMill GitHub stars">
-<img src="https://img.shields.io/github/last-commit/JungMK0720/PawMill?style=flat-square&label=Last%20Commit&labelColor=2D333B&color=0F766E" alt="PawMill last commit">
-<img src="https://img.shields.io/github/actions/workflow/status/JungMK0720/PawMill/ci.yml?style=flat-square&label=CI&labelColor=2D333B&color=0F766E" alt="PawMill CI workflow status">
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Rust-2D333B?style=flat-square&logo=rust&logoColor=FFFFFF" alt="Rust">
-</p>
-
 <a href="https://github.com/JungMK0720/PawMill"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/pawmill.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/pawmill.webp 1x"><img align="right" alt="PawMill: pixel-art animals running on treadmills above the Friends and Statistics windows" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/pawmill.webp"></picture></a>
+
+<p>
+<a href="https://github.com/JungMK0720/PawMill/releases/latest"><picture><source media="(prefers-color-scheme: dark) and (min-width: 580px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-pawmill-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-pawmill-mobile-dark.svg"><source media="(max-width: 579px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-pawmill-mobile-light.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-pawmill-light.svg" alt="Download PawMill"></picture></a>
+<a href="https://github.com/JungMK0720/PawMill"><picture><source media="(prefers-color-scheme: dark) and (min-width: 580px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/star-pawmill-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/star-pawmill-mobile-dark.svg"><source media="(max-width: 579px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/star-pawmill-mobile-light.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/star-pawmill-light.svg" alt="Star PawMill on GitHub"></picture></a>
+<br>
+<sub>Released for Windows 11, GPL-3.0, in Korean, English, Japanese, and Chinese.</sub>
+</p>
 
 PawMill tracks your work hours with no start button. A pixel animal runs on a treadmill as you work and rests with you.
 
 - It counts keyboard and mouse input as work time and ignores videos, games, and long breaks.
 - There is no installer, login, or server, and the single executable uses about 2 MB of memory.
-- Logged work hours unlock 12 zodiac animals, 6 workouts, and 4 skins.
+- Logged work hours unlock 12 zodiac animals, 6 workouts, and 4 skins.<br clear="all">
 
 <p>
-<a href="https://github.com/JungMK0720/PawMill/releases/latest"><img src="https://img.shields.io/badge/Download%20Latest-0F766E?style=for-the-badge" alt="Download latest PawMill release"></a>
-<a href="https://github.com/JungMK0720/PawMill"><img src="https://img.shields.io/badge/Star%20on%20GitHub-57606A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Star PawMill on GitHub"></a><br clear="all">
+<img src="https://img.shields.io/badge/Rust-2D333B?style=flat-square&logo=rust&logoColor=FFFFFF" alt="Rust">
 </p>
 
 ### [Decorate Folder](https://github.com/JungMK0720/decorate-folder)
 
+<a href="https://github.com/JungMK0720/decorate-folder"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/decorate-folder.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/decorate-folder.webp 1x"><img align="right" alt="Decorate Folder: a blue folder icon with a poodle next to a grid of ready-made folder designs" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/decorate-folder.webp"></picture></a>
+
 <p>
-<img src="https://img.shields.io/badge/Status-Released-0F766E?style=flat-square&labelColor=2D333B" alt="Status: Released">
-<img src="https://img.shields.io/badge/Platform-Windows%2010%20and%2011-57606A?style=flat-square&labelColor=2D333B" alt="Platform: Windows 10 and 11">
-<img src="https://img.shields.io/badge/License-GPL--3.0-57606A?style=flat-square&labelColor=2D333B" alt="License: GPL-3.0">
-<img src="https://img.shields.io/badge/Kind-Open%20Source-57606A?style=flat-square&labelColor=2D333B" alt="Kind: Open Source">
-<img src="https://img.shields.io/badge/Mode-Fully%20Offline-57606A?style=flat-square&labelColor=2D333B" alt="Mode: Fully Offline">
+<a href="https://github.com/JungMK0720/decorate-folder/releases/latest"><picture><source media="(prefers-color-scheme: dark) and (min-width: 580px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-decorate-folder-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-decorate-folder-mobile-dark.svg"><source media="(max-width: 579px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-decorate-folder-mobile-light.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-decorate-folder-light.svg" alt="Download Decorate Folder"></picture></a>
+<a href="https://github.com/JungMK0720/decorate-folder"><picture><source media="(prefers-color-scheme: dark) and (min-width: 580px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/star-decorate-folder-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/star-decorate-folder-mobile-dark.svg"><source media="(max-width: 579px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/star-decorate-folder-mobile-light.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/star-decorate-folder-light.svg" alt="Star Decorate Folder on GitHub"></picture></a>
 <br>
-<img src="https://img.shields.io/github/v/release/JungMK0720/decorate-folder?style=flat-square&label=Release&labelColor=2D333B&color=0F766E" alt="Decorate Folder latest release">
-<img src="https://img.shields.io/github/downloads/JungMK0720/decorate-folder/total?style=flat-square&label=Downloads&labelColor=2D333B&color=0F766E" alt="Decorate Folder total downloads">
-<img src="https://img.shields.io/github/stars/JungMK0720/decorate-folder?style=flat-square&label=Stars&labelColor=2D333B&color=0F766E" alt="Decorate Folder GitHub stars">
-<img src="https://img.shields.io/github/last-commit/JungMK0720/decorate-folder?style=flat-square&label=Last%20Commit&labelColor=2D333B&color=0F766E" alt="Decorate Folder last commit">
-<img src="https://img.shields.io/github/actions/workflow/status/JungMK0720/decorate-folder/build.yml?style=flat-square&label=Build&labelColor=2D333B&color=0F766E" alt="Decorate Folder build workflow status">
+<sub>Released for Windows 10 and 11, GPL-3.0, fully offline.</sub>
 </p>
+
+You can drag in a folder, pick a custom look, and apply a new folder icon in one click.
+
+- You can style icons with colors, emoji, text, or your own photos and save reusable designs.
+- It edits many folders at once, batch-converts images to ICO, and restores originals anytime.<br clear="all">
 
 <p>
 <img src="https://img.shields.io/badge/Tauri-2D333B?style=flat-square&logo=tauri&logoColor=FFFFFF" alt="Tauri">
@@ -104,29 +92,24 @@ PawMill tracks your work hours with no start button. A pixel animal runs on a tr
 <img src="https://img.shields.io/badge/TypeScript-2D333B?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript">
 </p>
 
-<a href="https://github.com/JungMK0720/decorate-folder"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/decorate-folder.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/decorate-folder.webp 1x"><img align="right" alt="Decorate Folder: a blue folder icon with a poodle next to a grid of ready-made folder designs" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/decorate-folder.webp"></picture></a>
-
-You can drag in a folder, pick a custom look, and apply a new folder icon in one click.
-
-- You can style icons with colors, emoji, text, or your own photos and save reusable designs.
-- It edits many folders at once, batch-converts images to ICO, and restores originals anytime.
-
-<p>
-<a href="https://github.com/JungMK0720/decorate-folder/releases/latest"><img src="https://img.shields.io/badge/Download%20Latest-0F766E?style=for-the-badge" alt="Download latest Decorate Folder release"></a>
-<a href="https://github.com/JungMK0720/decorate-folder"><img src="https://img.shields.io/badge/Star%20on%20GitHub-57606A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Star Decorate Folder on GitHub"></a><br clear="all">
-</p>
-
 ## Games
 
 ### [Warhop](https://warhop.minkyulabs.com/)
 
+<a href="https://warhop.minkyulabs.com/"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/warhop.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/warhop.webp 1x"><img align="right" alt="Warhop: two blocky soldiers facing each other under the Warhop logo" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/warhop.webp"></picture></a>
+
 <p>
-<img src="https://img.shields.io/badge/Status-Live-0F766E?style=flat-square&labelColor=2D333B" alt="Status: Live">
-<img src="https://img.shields.io/badge/Platform-Web%20Browser-57606A?style=flat-square&labelColor=2D333B" alt="Platform: Web browser">
-<img src="https://img.shields.io/badge/Kind-Multiplayer%20FPS-57606A?style=flat-square&labelColor=2D333B" alt="Kind: Multiplayer FPS">
-<img src="https://img.shields.io/badge/Players-Up%20to%2016-57606A?style=flat-square&labelColor=2D333B" alt="Players: Up to 16">
-<img src="https://img.shields.io/badge/Signups-281-57606A?style=flat-square&labelColor=2D333B" alt="Signups: 281">
+<a href="https://warhop.minkyulabs.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-play-dark.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-play-light.svg" alt="Play Warhop in the browser"></picture></a>
+<a href="https://github.com/minkyu-k530/warhop-core"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-code-dark.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-code-light.svg" alt="View Warhop core code on GitHub"></picture></a>
+<br>
+<sub>Live multiplayer for up to 16 players, with 281 sign-ups.</sub>
 </p>
+
+Warhop is a fast browser first-person shooter on desktop and mobile, with nothing to install.
+
+- It includes team matches, free-for-all, bomb defusal, battle royale, and 4-player zombie co-op.
+- After the old host went down, I moved hosting to Cloudflare Pages and AWS EC2.
+- The server saves in-game point changes, not browser totals. I check live matches before deploying.<br clear="all">
 
 <p>
 <img src="https://img.shields.io/badge/JavaScript-2D333B?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript">
@@ -137,28 +120,19 @@ You can drag in a folder, pick a custom look, and apply a new folder icon in one
 <img src="https://img.shields.io/badge/Terraform-2D333B?style=flat-square&logo=terraform&logoColor=FFFFFF" alt="Terraform">
 </p>
 
-<a href="https://warhop.minkyulabs.com/"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/warhop.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/warhop.webp 1x"><img align="right" alt="Warhop: two blocky soldiers facing each other under the Warhop logo" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/warhop.webp"></picture></a>
-
-Warhop is a fast browser first-person shooter on desktop and mobile, with nothing to install.
-
-- It includes team matches, free-for-all, bomb defusal, battle royale, and 4-player zombie co-op.
-- After the old host went down, I moved hosting to Cloudflare Pages and AWS EC2.
-- The server saves in-game point changes, not browser totals. I check live matches before deploying.
-
-<p>
-<a href="https://warhop.minkyulabs.com/"><img src="https://img.shields.io/badge/Play%20in%20Browser-0F766E?style=for-the-badge" alt="Play Warhop in browser"></a>
-<a href="https://github.com/minkyu-k530/warhop-core"><img src="https://img.shields.io/badge/View%20Core%20Code-57606A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View Warhop core code on GitHub"></a><br clear="all">
-</p>
-
 ### Server Room Simulator
 
+<picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/srs.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/srs.webp 1x"><img align="right" alt="Server Room Simulator: the start screen beside a server rack labeled Rack A" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/srs.webp"></picture>
+
 <p>
-<img src="https://img.shields.io/badge/Status-Playable%20Build-0F766E?style=flat-square&labelColor=2D333B" alt="Status: Playable build">
-<img src="https://img.shields.io/badge/Platform-Web%203D-57606A?style=flat-square&labelColor=2D333B" alt="Platform: Web 3D">
-<img src="https://img.shields.io/badge/Team-Solo-57606A?style=flat-square&labelColor=2D333B" alt="Team: Solo">
-<img src="https://img.shields.io/badge/Kind-Operations%20Sim-57606A?style=flat-square&labelColor=2D333B" alt="Kind: Operations simulator">
-<img src="https://img.shields.io/badge/Source-Private%20Repo-57606A?style=flat-square&labelColor=2D333B" alt="Source: Private repository">
+<sub>Playable web 3D operations sim, built solo. Private repo.</sub>
 </p>
+
+In this first-person game, you trace alerts with a virtual Linux shell and replace broken parts.
+
+- All rules run on the server 10 times a second, while browsers only render and send input.
+- Moving network transfers off the game loop cut the slowest 100-player update from 537 ms to 28.7 ms.
+- It now exposes hidden disk-full errors and recovers by alternating between two backup saves.<br clear="all">
 
 <p>
 <img src="https://img.shields.io/badge/Java%2021-2D333B?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java 21">
@@ -168,14 +142,6 @@ Warhop is a fast browser first-person shooter on desktop and mobile, with nothin
 <img src="https://img.shields.io/badge/three.js-2D333B?style=flat-square&logo=threedotjs&logoColor=FFFFFF" alt="three.js">
 <img src="https://img.shields.io/badge/WebSocket-2D333B?style=flat-square" alt="WebSocket">
 </p>
-
-<picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/srs.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/srs.webp 1x"><img align="right" alt="Server Room Simulator: the start screen beside a server rack labeled Rack A" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/srs.webp"></picture>
-
-In this first-person game, you trace alerts with a virtual Linux shell and replace broken parts.
-
-- All rules run on the server 10 times a second, while browsers only render and send input.
-- Moving network transfers off the game loop cut the slowest 100-player update from 537 ms to 28.7 ms.
-- It now exposes hidden disk-full errors and recovers by alternating between two backup saves.<br clear="all">
 
 <details>
 <summary>Load test chart for 100 players</summary>
@@ -194,16 +160,18 @@ In this first-person game, you trace alerts with a virtual Linux shell and repla
 
 ### [Catch & Meow](https://github.com/desktop-joy-fishing/releases)
 
+<a href="https://github.com/desktop-joy-fishing/releases"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/catch-meow.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/catch-meow.webp 1x"><img align="right" alt="Catch and Meow: an orange cat ice-fishing in the corner of a desktop next to a document window" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/catch-meow.webp"></picture></a>
+
 <p>
-<img src="https://img.shields.io/badge/Status-Steam%20Prep,%20Early%20Builds-0F766E?style=flat-square&labelColor=2D333B" alt="Status: Steam prep and early builds">
-<img src="https://img.shields.io/badge/Platform-Windows%20and%20macOS-57606A?style=flat-square&labelColor=2D333B" alt="Platform: Windows and macOS">
-<img src="https://img.shields.io/badge/Price-Free,%20No%20Ads-57606A?style=flat-square&labelColor=2D333B" alt="Price: Free, no ads">
-<img src="https://img.shields.io/badge/Kind-Desktop%20Pet%20Game-57606A?style=flat-square&labelColor=2D333B" alt="Kind: Desktop pet game">
-<img src="https://img.shields.io/badge/Source-Private%20Repo-57606A?style=flat-square&labelColor=2D333B" alt="Source: Private repository">
+<a href="https://github.com/desktop-joy-fishing/releases"><picture><source media="(prefers-color-scheme: dark) and (min-width: 580px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-catch-meow-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-catch-meow-mobile-dark.svg"><source media="(max-width: 579px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-catch-meow-mobile-light.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/download-catch-meow-light.svg" alt="Download the free Catch and Meow build"></picture></a>
 <br>
-<img src="https://img.shields.io/github/v/release/desktop-joy-fishing/releases?style=flat-square&label=Release&labelColor=2D333B&color=0F766E" alt="Catch and Meow latest release">
-<img src="https://img.shields.io/github/downloads/desktop-joy-fishing/releases/total?style=flat-square&label=Downloads&labelColor=2D333B&color=0F766E" alt="Catch and Meow total downloads">
+<sub>Free early build for Windows and macOS with no ads. Steam release in the works. Private repo.</sub>
 </p>
+
+A cat ice-fishes in your screen corner while you work, and clicks pass right through it.
+
+- It has 424 fish species, 9 fishing spots, an aquarium, and room-code co-op for up to 4 cats.
+- One shared codebase builds both desktop versions and delivers updates automatically.<br clear="all">
 
 <p>
 <img src="https://img.shields.io/badge/C%23-2D333B?style=flat-square" alt="C#">
@@ -214,25 +182,18 @@ In this first-person game, you trace alerts with a virtual Linux shell and repla
 <img src="https://img.shields.io/badge/Steamworks-2D333B?style=flat-square&logo=steam&logoColor=FFFFFF" alt="Steamworks">
 </p>
 
-<a href="https://github.com/desktop-joy-fishing/releases"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/catch-meow.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/catch-meow.webp 1x"><img align="right" alt="Catch and Meow: an orange cat ice-fishing in the corner of a desktop next to a document window" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/catch-meow.webp"></picture></a>
-
-A cat ice-fishes in your screen corner while you work, and clicks pass right through it.
-
-- It has 424 fish species, 9 fishing spots, an aquarium, and room-code co-op for up to 4 cats.
-- One shared codebase builds both desktop versions and delivers updates automatically.
-
-<p>
-<a href="https://github.com/desktop-joy-fishing/releases"><img src="https://img.shields.io/badge/Download%20Free%20Build-0F766E?style=for-the-badge" alt="Download free Catch and Meow build"></a><br clear="all">
-</p>
-
 ### Nyangbung: Cat Village Fish Buns
 
+<picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/nyangbung.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/nyangbung.webp 1x"><img align="right" alt="Nyangbung: a cat selling fish-shaped buns from a street cart in a snowy alley while a police cat watches" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/nyangbung.webp"></picture>
+
 <p>
-<img src="https://img.shields.io/badge/Status-In%20Development-57606A?style=flat-square&labelColor=2D333B" alt="Status: In Development">
-<img src="https://img.shields.io/badge/Platform-Web%20and%20Desktop-57606A?style=flat-square&labelColor=2D333B" alt="Platform: Web and Desktop">
-<img src="https://img.shields.io/badge/Team-2%20Members-57606A?style=flat-square&labelColor=2D333B" alt="Team: 2 Members">
-<img src="https://img.shields.io/badge/Type-Indie%20Game-57606A?style=flat-square&labelColor=2D333B" alt="Type: Indie Game">
+<sub>Indie game in development for web and desktop by a team of two.</sub>
 </p>
+
+A cat runs a fish-bun stall in a snowy alley to pay off debt.
+
+- Staying put raises prices and police risk. Getting caught costs most of what you earned that day.
+- The core loop centers on baking, selling, folding up the cart, and fleeing.<br clear="all">
 
 <p>
 <img src="https://img.shields.io/badge/TypeScript-2D333B?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript">
@@ -241,23 +202,21 @@ A cat ice-fishes in your screen corner while you work, and clicks pass right thr
 <img src="https://img.shields.io/badge/Tauri-2D333B?style=flat-square&logo=tauri&logoColor=FFFFFF" alt="Tauri">
 </p>
 
-<picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/nyangbung.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/nyangbung.webp 1x"><img align="right" alt="Nyangbung: a cat selling fish-shaped buns from a street cart in a snowy alley while a police cat watches" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/nyangbung.webp"></picture>
-
-A cat runs a fish-bun stall in a snowy alley to pay off debt.
-
-- Staying put raises prices and police risk. Getting caught costs most of what you earned that day.
-- The core loop centers on baking, selling, folding up the cart, and fleeing.<br clear="all">
-
 ## Backend, fintech and AI
 
 ### PlantGuard AI
 
+<picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/plantguard.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/plantguard.webp 1x"><img align="right" alt="PlantGuard AI status screen ranking machines to check first, with sensor evidence for one alert" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/plantguard.webp"></picture>
+
 <p>
-<img src="https://img.shields.io/badge/Status-In%20Development-57606A?style=flat-square&labelColor=2D333B" alt="Status: In Development">
-<img src="https://img.shields.io/badge/Team-Solo%20Rebuild-57606A?style=flat-square&labelColor=2D333B" alt="Team: Solo rebuild">
-<img src="https://img.shields.io/badge/Kind-Predictive%20Maintenance%20AI-57606A?style=flat-square&labelColor=2D333B" alt="Kind: Predictive maintenance AI">
-<img src="https://img.shields.io/badge/Source-Private%20Repo-57606A?style=flat-square&labelColor=2D333B" alt="Source: Private repository">
+<sub>In development, solo rebuild for predictive maintenance. Private repo.</sub>
 </p>
+
+PlantGuard AI forecasts faults in semiconductor etch tools by replaying PHM 2018 sensor logs.
+
+- It scores fault risk for each tool and shows the sensor evidence behind every alert it raises.
+- After testing 8 models, it uses a simple pressure z-score to cut down false alarms.
+- Training, offline scoring, and live checks all run through the same feature calculation code.<br clear="all">
 
 <p>
 <img src="https://img.shields.io/badge/Python-2D333B?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python">
@@ -267,23 +226,21 @@ A cat runs a fish-bun stall in a snowy alley to pay off debt.
 <img src="https://img.shields.io/badge/FastAPI-2D333B?style=flat-square&logo=fastapi&logoColor=FFFFFF" alt="FastAPI">
 </p>
 
-<picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/plantguard.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/plantguard.webp 1x"><img align="right" alt="PlantGuard AI status screen ranking machines to check first, with sensor evidence for one alert" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/plantguard.webp"></picture>
-
-PlantGuard AI forecasts faults in semiconductor etch tools by replaying PHM 2018 sensor logs.
-
-- It scores fault risk for each tool and shows the sensor evidence behind every alert it raises.
-- After testing 8 models, it uses a simple pressure z-score to cut down false alarms.
-- Training, offline scoring, and live checks all run through the same feature calculation code.<br clear="all">
-
 ### [Naran](https://github.com/naran-finance/naran-frontend)
 
+<a href="https://github.com/naran-finance/naran-frontend"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/naran.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/naran.webp 1x"><img align="right" alt="Naran investing roadmap, six steps from financial basics to derivatives" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/naran.webp"></picture></a>
+
 <p>
-<img src="https://img.shields.io/badge/Status-In%20Development-57606A?style=flat-square&labelColor=2D333B" alt="Status: In Development">
-<img src="https://img.shields.io/badge/Platform-Web%20App-57606A?style=flat-square&labelColor=2D333B" alt="Platform: Web app">
-<img src="https://img.shields.io/badge/Team-Team%20Project-57606A?style=flat-square&labelColor=2D333B" alt="Team: Team project">
-<img src="https://img.shields.io/badge/Kind-Finance%20Learning%20Service-57606A?style=flat-square&labelColor=2D333B" alt="Kind: Finance learning service">
-<img src="https://img.shields.io/badge/Source-Public%20Frontend-57606A?style=flat-square&labelColor=2D333B" alt="Source: Public frontend">
+<a href="https://github.com/naran-finance/naran-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-frontend-dark.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-frontend-light.svg" alt="View Naran frontend repository on GitHub"></picture></a>
+<br>
+<sub>Web app in development by a team. Frontend code is public.</sub>
 </p>
+
+Naran teaches investing from brokerage basics to derivatives with lessons and paper trading.
+
+- Its rule engine avoids black-box behavior and returns the same result for identical inputs.
+- A quant batch uses point-in-time data, triple-barrier labels, and purged K-fold.
+- It now sits alongside MyBank, EasyCapital, and BestCard as part of a shared finance suite.<br clear="all">
 
 <p>
 <img src="https://img.shields.io/badge/Java%2021-2D333B?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java 21">
@@ -294,26 +251,16 @@ PlantGuard AI forecasts faults in semiconductor etch tools by replaying PHM 2018
 <img src="https://img.shields.io/badge/Terraform-2D333B?style=flat-square&logo=terraform&logoColor=FFFFFF" alt="Terraform">
 </p>
 
-<a href="https://github.com/naran-finance/naran-frontend"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/naran.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/naran.webp 1x"><img align="right" alt="Naran investing roadmap, six steps from financial basics to derivatives" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/naran.webp"></picture></a>
-
-Naran teaches investing from brokerage basics to derivatives with lessons and paper trading.
-
-- Its rule engine avoids black-box behavior and returns the same result for identical inputs.
-- A quant batch uses point-in-time data, triple-barrier labels, and purged K-fold.
-- It now sits alongside MyBank, EasyCapital, and BestCard as part of a shared finance suite.
-
-<p>
-<a href="https://github.com/naran-finance/naran-frontend"><img src="https://img.shields.io/badge/View%20Frontend%20Repo-57606A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View Naran frontend repository on GitHub"></a><br clear="all">
-</p>
-
 ### Jikim
 
 <p>
-<img src="https://img.shields.io/badge/Status-In%20Development,%20Stage%201%20of%203-57606A?style=flat-square&labelColor=2D333B" alt="Status: In Development, stage 1 of 3">
-<img src="https://img.shields.io/badge/Team-Solo-57606A?style=flat-square&labelColor=2D333B" alt="Team: Solo">
-<img src="https://img.shields.io/badge/Kind-IAM%20Backend-57606A?style=flat-square&labelColor=2D333B" alt="Kind: IAM backend">
-<img src="https://img.shields.io/badge/Source-Private%20Repo-57606A?style=flat-square&labelColor=2D333B" alt="Source: Private repository">
+<sub>Solo IAM backend in development (stage 1 of 3). Private repo.</sub>
 </p>
+
+Jikim checks staff identity and roles on every customer or ledger call and records an audit log.
+
+- Staff OIDC login, TOTP two-factor checks, and suspension that locks open bank screens are done.
+- Next come masked customer records unlocked with a reason and ledger fixes needing two approvals.
 
 <p>
 <img src="https://img.shields.io/badge/Java%2021-2D333B?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java 21">
@@ -324,19 +271,18 @@ Naran teaches investing from brokerage basics to derivatives with lessons and pa
 <img src="https://img.shields.io/badge/Docker-2D333B?style=flat-square&logo=docker&logoColor=FFFFFF" alt="Docker">
 </p>
 
-Jikim checks staff identity and roles on every customer or ledger call and records an audit log.
-
-- Staff OIDC login, TOTP two-factor checks, and suspension that locks open bank screens are done.
-- Next come masked customer records unlocked with a reason and ledger fixes needing two approvals.
-
 ### [MyBank](https://github.com/mybank-service/frontend)
 
 <p>
-<img src="https://img.shields.io/badge/Status-In%20Development-57606A?style=flat-square&labelColor=2D333B" alt="Status: In Development">
-<img src="https://img.shields.io/badge/Platform-Web%20App-57606A?style=flat-square&labelColor=2D333B" alt="Platform: Web app">
-<img src="https://img.shields.io/badge/Kind-Banking%20Simulator-57606A?style=flat-square&labelColor=2D333B" alt="Kind: Banking simulator">
-<img src="https://img.shields.io/badge/Source-Public%20Frontend-57606A?style=flat-square&labelColor=2D333B" alt="Source: Public frontend">
+<a href="https://github.com/mybank-service/frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-frontend-dark.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-frontend-light.svg" alt="View MyBank frontend repository on GitHub"></picture></a>
+<br>
+<sub>Web app in development. Frontend code is public.</sub>
 </p>
+
+MyBank lets you practice everyday banking tasks using mock customers and virtual money.
+
+- Deposit, savings, loan repayment, and DSR (debt-service ratio) calculators share one rule set.
+- Ledger entries cannot be edited or deleted, and staff sign-in through Jikim is being wired up.
 
 <p>
 <img src="https://img.shields.io/badge/Java%2021-2D333B?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java 21">
@@ -346,32 +292,13 @@ Jikim checks staff identity and roles on every customer or ledger call and recor
 <img src="https://img.shields.io/badge/React-2D333B?style=flat-square&logo=react&logoColor=FFFFFF" alt="React">
 </p>
 
-MyBank lets you practice everyday banking tasks using mock customers and virtual money.
-
-- Deposit, savings, loan repayment, and DSR (debt-service ratio) calculators share one rule set.
-- Ledger entries cannot be edited or deleted, and staff sign-in through Jikim is being wired up.
-
-<p>
-<a href="https://github.com/mybank-service/frontend"><img src="https://img.shields.io/badge/View%20Frontend%20Repo-57606A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View MyBank frontend repository on GitHub"></a>
-</p>
-
 ## Team project: D-MIN
 
 <p>
-<img src="https://img.shields.io/badge/Status-Completed-57606A?style=flat-square&labelColor=2D333B" alt="Status: Completed">
-<img src="https://img.shields.io/badge/Team-6%20Members-57606A?style=flat-square&labelColor=2D333B" alt="Team: 6 members">
-<img src="https://img.shields.io/badge/Role-Deployment%20and%20Monitoring-57606A?style=flat-square&labelColor=2D333B" alt="Role: Deployment and monitoring">
-<img src="https://img.shields.io/badge/Kind-Port%20Ops%20AI%20Console-57606A?style=flat-square&labelColor=2D333B" alt="Kind: Port operations AI console">
-<img src="https://img.shields.io/badge/Program-SKALA%204th%20Final-57606A?style=flat-square&labelColor=2D333B" alt="Program: SKALA 4th final project">
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Amazon%20EKS-2D333B?style=flat-square" alt="Amazon EKS">
-<img src="https://img.shields.io/badge/Kubernetes-2D333B?style=flat-square&logo=kubernetes&logoColor=FFFFFF" alt="Kubernetes">
-<img src="https://img.shields.io/badge/PostgreSQL%20%28RDS%29-2D333B?style=flat-square&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL RDS">
-<img src="https://img.shields.io/badge/GitHub%20Actions-2D333B?style=flat-square&logo=githubactions&logoColor=FFFFFF" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Prometheus-2D333B?style=flat-square&logo=prometheus&logoColor=FFFFFF" alt="Prometheus">
-<img src="https://img.shields.io/badge/Grafana-2D333B?style=flat-square&logo=grafana&logoColor=FFFFFF" alt="Grafana">
+<a href="https://team-laytime.github.io/D-MIN-front/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-demo-dark.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-demo-light.svg" alt="Open D-MIN live demo"></picture></a>
+<a href="https://github.com/team-laytime/D-MIN-front"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-frontend-dark.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-frontend-light.svg" alt="View D-MIN frontend repository on GitHub"></picture></a>
+<br>
+<sub>Completed final project for SKALA Cohort 4, team of 6. Handled deployment and monitoring.</sub>
 </p>
 
 D-MIN schedules port berths under weather limits and drafts reports or emails to cut wait costs.
@@ -383,8 +310,12 @@ D-MIN schedules port berths under weather limits and drafts reports or emails to
 - I narrowed the 300-second auto-rollback check so it judges only newly deployed pods.
 
 <p>
-<a href="https://team-laytime.github.io/D-MIN-front/"><img src="https://img.shields.io/badge/Live%20Demo-0F766E?style=for-the-badge" alt="Open D-MIN live demo"></a>
-<a href="https://github.com/team-laytime/D-MIN-front"><img src="https://img.shields.io/badge/View%20Frontend%20Repo-57606A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View D-MIN frontend repository on GitHub"></a>
+<img src="https://img.shields.io/badge/Amazon%20EKS-2D333B?style=flat-square" alt="Amazon EKS">
+<img src="https://img.shields.io/badge/Kubernetes-2D333B?style=flat-square&logo=kubernetes&logoColor=FFFFFF" alt="Kubernetes">
+<img src="https://img.shields.io/badge/PostgreSQL%20%28RDS%29-2D333B?style=flat-square&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL RDS">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2D333B?style=flat-square&logo=githubactions&logoColor=FFFFFF" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Prometheus-2D333B?style=flat-square&logo=prometheus&logoColor=FFFFFF" alt="Prometheus">
+<img src="https://img.shields.io/badge/Grafana-2D333B?style=flat-square&logo=grafana&logoColor=FFFFFF" alt="Grafana">
 </p>
 
 <details>
