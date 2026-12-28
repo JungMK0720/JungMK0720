@@ -1,4 +1,5 @@
-# Redraws the activity cards every night and publishes them to the `output` branch.
+# Redraws the activity cards and the project buttons every night and publishes them to
+# the `output` branch.
 # Nothing is committed to main.
 name: profile cards
 
@@ -10,6 +11,8 @@ on:
     branches: [main]
     paths:
       - scripts/build-cards.mjs
+      - scripts/build-buttons.mjs
+      - scripts/draw.mjs
       - .github/workflows/profile.yml
 
 permissions:
@@ -37,6 +40,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PREV_DATA: ${{ runner.temp }}/prev.json
+
+      - name: Draw project buttons with today's star and download counts
+        run: node scripts/build-buttons.mjs dist
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Publish to the output branch
         working-directory: dist

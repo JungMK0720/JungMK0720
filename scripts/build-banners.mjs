@@ -19,10 +19,10 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { esc, n, star, type } from "./draw.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ASSETS = join(HERE, "..", "assets");
-const FACES = JSON.parse(readFileSync(join(HERE, "lettering.json"), "utf8"));
 const sprite = (name) => `data:image/png;base64,${readFileSync(join(ASSETS, "sprites", name)).toString("base64")}`;
 const DOG = sprite("dog-run.png");
 const DOG_ASLEEP = sprite("dog-sleep.png");
@@ -144,32 +144,6 @@ const CHART = {
 
 // ---------------------------------------------------------------- helpers
 
-const n = (v) => String(Number(v.toFixed(2)));
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-
-// Moves an absolute path sideways. Font outlines only use M, L, H, V, Q, C and Z.
-function shift(path, dx) {
-  return path.replace(/([MLHVQCZ])([^MLHVQCZ]*)/g, (_, cmd, args) => {
-    const nums = args.match(/-?[\d.]+/g) ?? [];
-    return cmd + nums.map((v, i) => (cmd === "H" || (cmd !== "V" && i % 2 === 0) ? n(Number(v) + dx) : v)).join(" ");
-  });
-}
-
-// Sets one line of large type. Returns the markup and the width it takes up.
-function type(face, s, x, y, size, fill, tracking = 0) {
-  const { glyphs, kern } = FACES[face];
-  let pen = 0, d = "", prev = "";
-  for (const ch of s) {
-    if (!glyphs[ch]) throw new Error(`no outline for "${ch}" in ${face}, add it in make-lettering.py`);
-    if (prev) pen += (kern[prev + ch] ?? 0) + tracking;
-    d += shift(glyphs[ch][1], pen);
-    pen += glyphs[ch][0];
-    prev = ch;
-  }
-  const k = size / 1000;
-  return { width: pen * k, svg: `<path transform="translate(${n(x)} ${n(y)}) scale(${Number(k.toFixed(4))})" fill="${fill}" d="${d}"/>` };
-}
-
 const note = (s, x, y, size, fill, extra = "") => `<text x="${n(x)}" y="${n(y)}" font-size="${size}" fill="${fill}"${extra}>${esc(s)}</text>`;
 
 function svg(w, h, label, css, body) {
@@ -245,15 +219,6 @@ function banner(theme, L, label, css, draw, wide, pinned) {
 const header = (theme, L) => banner(theme, L, content.label, RUN, (l) => layout(THEMES[theme], l), HEADER[""], PINNED.header);
 
 // ---------------------------------------------------------------- star banner
-
-function star(cx, cy, r) {
-  const points = Array.from({ length: 10 }, (_, i) => {
-    const a = -Math.PI / 2 + (i * Math.PI) / 5;
-    const q = i % 2 ? r * 0.42 : r;
-    return `${n(cx + q * Math.cos(a))} ${n(cy + q * Math.sin(a))}`;
-  });
-  return `M${points.join("L")}Z`;
-}
 
 // One round of the scene, in running frames of 0.18 s: the dog runs, jumps with its legs
 // stretched (frame 3), reaches a star at HIT seconds and runs on. The button lights up at HIT.
