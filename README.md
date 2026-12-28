@@ -58,7 +58,7 @@
       </p>
       <p>
 <img src="https://img.shields.io/github/v/release/JungMK0720/PawMill?style=flat-square&label=Release&labelColor=1E293B&color=15803D" alt="PawMill latest release">
-<img src="https://img.shields.io/github/downloads/JungMK0720/PawMill/total?style=flat-square&label=Downloads&labelColor=1E293B&color=1D4ED8" alt="PawMill total downloads">
+<img src="https://img.shields.io/github/downloads/JungMK0720/PawMill/pawmill.exe?style=flat-square&label=Downloads&labelColor=1E293B&color=1D4ED8" alt="PawMill app downloads">
 <img src="https://img.shields.io/github/stars/JungMK0720/PawMill?style=flat-square&label=Stars&labelColor=1E293B&color=D97706" alt="PawMill GitHub stars">
 <img src="https://img.shields.io/github/last-commit/JungMK0720/PawMill?style=flat-square&label=Last%20Commit&labelColor=1E293B&color=475569" alt="PawMill last commit">
 <img src="https://img.shields.io/github/actions/workflow/status/JungMK0720/PawMill/ci.yml?style=flat-square&label=CI&labelColor=1E293B" alt="PawMill CI workflow status">
