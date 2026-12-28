@@ -1,354 +1,224 @@
 #!/usr/bin/env node
-// Draws the animated banners under assets/: the profile header, the open-source
-// star banner and the footer. Each one comes in a wide and a narrow (phone)
-// layout and in a light and a dark theme, so the README can pick the right file
-// with <picture> media queries.
+/*
+ * Fixed: 28DEC2026
+ * Purpose: 카드 모양 배너를 없애고 글자와 선 하나로 된 배너를 PC, 태블릿, 휴대폰용으로 따로 그린다.
+ * Expected Effect: The profile reads clearly at any width, and no text shrinks below about 12 px.
+ */
+// Draws the SVGs under assets/: the profile header and the load-test chart.
+// Each one is laid out separately for wide, tablet and phone columns and comes in
+// a dark and a light theme. The README picks the right file with <picture>.
 //
 //   node scripts/build-banners.mjs
 //
 // No dependencies. Edit the copy in the "content" block and run it again.
-import { mkdirSync, writeFileSync } from "node:fs";
+// Large type is drawn from scripts/lettering.json (see make-lettering.py).
+import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ASSETS = join(dirname(fileURLToPath(import.meta.url)), "..", "assets");
+const HERE = dirname(fileURLToPath(import.meta.url));
+const ASSETS = join(HERE, "..", "assets");
+const FACES = JSON.parse(readFileSync(join(HERE, "lettering.json"), "utf8"));
+const DOG = readFileSync(join(ASSETS, "sprites", "dog-run.png")).toString("base64");
 
+// The page background shows through, so these match GitHub's own dark and light themes.
 const THEMES = {
-  dark: {
-    canvas: "#0B0F17", frame: "#212B3B", hero: "#141C2B", tile: "#121824", line: "#243044",
-    pill: "#17253B", pillLine: "#27416B", accent: "#58A6FF", glow: 0.13,
-    hi: "#F3F6FC", mid: "#B8C4D4", muted: "#7A899E", name2: "#7D8B9F",
-    chip: "#182131", chipLine: "#2A3850", track: "#1B2435",
-    good: "#3FE08A", goodBg: "#102921", goodLine: "#1E5240", bad: "#FF6B6B",
-    star: "#F2C14E", starBg: "#2A2212", starLine: "#5C4A1C",
-  },
-  light: {
-    canvas: "#F6F8FB", frame: "#D8E0EC", hero: "#FFFFFF", tile: "#FFFFFF", line: "#DCE3EE",
-    pill: "#EFF6FF", pillLine: "#BFDBFE", accent: "#2563EB", glow: 0.07,
-    hi: "#0F172A", mid: "#334155", muted: "#64748B", name2: "#64748B",
-    chip: "#F1F5F9", chipLine: "#CBD5E1", track: "#E2E8F0",
-    good: "#16A34A", goodBg: "#ECFDF3", goodLine: "#BBF7D0", bad: "#EF4444",
-    star: "#D97706", starBg: "#FFF7E6", starLine: "#FCD9A0",
-  },
+  dark: { ink: "#E6EDF3", soft: "#9DA7B3", line: "#C9D1D9", tick: "#6E7681", accent: "#3FB9A8", bar: "#8B949E", page: "#0D1117" },
+  light: { ink: "#1F2328", soft: "#57606A", line: "#1F2328", tick: "#8C959F", accent: "#0F766E", bar: "#6E7781", page: "#FFFFFF" },
 };
-
-const SANS = `'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif`;
-const MONO = `'Consolas', 'SFMono-Regular', 'Menlo', monospace`;
+const SYSTEM = `-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif`;
 
 // ---------------------------------------------------------------- content
 
 const content = {
-  label: "Jung Minkyu, AI-assisted systems builder across open source, games and fintech",
-  pill: "AI-ASSISTED SYSTEMS BUILDER",
-  name: "Jung Minkyu",
-  nameKo: "정민규",
-  lead: "Building across Open Source, Games & Fintech with AI.",
-  leadNarrow: ["Building across Open Source,", "Games & Fintech with AI."],
-  body: ["Pushing beyond limits to adapt fast: ship real products,", "prove fixes with data, and keep services running."],
-  chips: [["Open Source", 108], ["3D Games", 92], ["Fintech", 82], ["Docker & K8s Study", 152]],
-  foot: "Seoul / Pangyo  |  SKALA 4th (862h)  |  B.S. Applied Software",
-  footNarrow: "Seoul / Pangyo  |  SKALA 4th (862h)",
-  tiles: [
-    { kind: "bar", label: "TICK LATENCY", context: "100 PLAYERS", value: "28.7ms", badge: "-94.6%",
-      sub: "Server Room Simulator (537ms → 28.7ms)", subNarrow: "537ms → 28.7ms" },
-    { kind: "live", label: "LIVE SERVICE", context: "WARHOP", value: "281", badge: "LIVE",
-      sub: "Sign-ups on Cloudflare Pages + EC2", subNarrow: "Warhop sign-ups" },
-    { kind: "stars", label: "OPEN SOURCE", context: "DEC 2026", value: "2 Apps", badge: "GPL-3.0",
-      sub: "PawMill v1.0 and Decorate Folder v2.0", subNarrow: "PawMill, Decorate Folder" },
-    { kind: "pulse", label: "DEPLOY SAFETY", context: "D-MIN", value: "300s Gate", badge: null,
-      sub: "OOMKill fix, New-Pod Auto-Rollback", subNarrow: "Auto-rollback on EKS" },
+  label: "Jung Minkyu, AI-native developer",
+  korean: "정민규",
+  role: "AI-native developer.",
+  promise: "I ship, measure, and keep it running.",
+  promiseNarrow: ["I ship, measure,", "and keep it running."],
+  // `was` is the value before the fix, drawn smaller and quieter.
+  numbers: [
+    { value: "281", notes: ["Browser FPS sign-ups", "Warhop"] },
+    { was: "537 →", value: "28.7 ms", accent: true, notes: ["Worst tick, 100 players", "Server Room Simulator"] },
+    { value: "2 apps", notes: ["Free and open source", "PawMill, Decorate Folder"] },
   ],
-  star: {
-    kicker: "OPEN SOURCE",
-    title: "Free Windows apps, built in the open",
-    titleNarrow: ["Free Windows apps,", "built in the open"],
-    body: "No account, no ads, no telemetry. If one of them makes your desktop nicer, a star helps the next person find it.",
-    bodyNarrow: ["No account, no ads, no telemetry.", "A star helps the next person find it."],
-    cta: "Give it a star",
+  chart: {
+    label: "Worst tick with 100 players: 537 ms before, 28.7 ms after moving sends off the tick thread",
+    before: { name: "Before", ms: 537, value: "537 ms" },
+    after: { name: "After", ms: 28.7, value: "28.7 ms" },
+    budget: { ms: 100, name: "100 ms budget" },
   },
-  footer: {
-    line: "Thanks for stopping by",
-    sub: "Cards refresh nightly. Stars, issues and pull requests are always welcome.",
-    subNarrow: ["Cards refresh nightly.", "Stars and issues are welcome."],
+};
+
+// ---------------------------------------------------------------- layouts
+
+// `w` is the width the README column really has, so sizes below are close to real pixels.
+const HEADER = {
+  "": {
+    w: 846, h: 372, ground: 240, dog: 1, dogRight: 10,
+    name: [["Jung Minkyu", 90]], nameSize: 118, korean: { size: 29, gap: 18 },
+    slogan: { size: 28, y: 166, step: 39, split: false },
+    numbers: { size: 38, x: [0, 256, 622], y: [296], note: 15.5, step: 22, gap: 30 },
   },
+  "-tablet": {
+    w: 600, h: 316, ground: 196, dog: 0.84, dogRight: 6,
+    name: [["Jung Minkyu", 70]], nameSize: 91, korean: { size: 23, gap: 13 },
+    slogan: { size: 22.5, y: 131, step: 32, split: false },
+    numbers: { size: 30, x: [0, 170, 424], y: [244], note: 14.5, step: 20, gap: 26 },
+  },
+  "-mobile": {
+    w: 330, h: 588, ground: 288, dog: 0.75, dogRight: 6,
+    name: [["Jung", 63], ["Minkyu", 151]], nameSize: 84, korean: { size: 19.5, gap: 8 },
+    slogan: { size: 20.5, y: 204, step: 29, split: true },
+    numbers: { size: 32, x: [0], y: [340, 430, 520], note: 15, step: 21, gap: 26 },
+  },
+};
+// GitHub drops the width conditions for people who pin the dark theme, so on their
+// phones the wide file shows up at a third of its size. Below 420 px it swaps itself
+// for this version: same canvas, larger type, no numbers.
+const PINNED = {
+  w: 846, h: 372, ground: 262, dog: 1.15, dogRight: 6,
+  name: [["Jung Minkyu", 112]], nameSize: 148, korean: null,
+  slogan: { size: 60, y: 226, step: 112, split: false, promiseSize: 47 },
+  numbers: null,
+};
+const CHART = {
+  "": { w: 846, h: 122, name: 74, bar: 34, row: 56, value: 24, note: 14.5 },
+  "-mobile": { w: 330, h: 162, name: 0, bar: 30, row: 76, value: 21, note: 14.5 },
 };
 
 // ---------------------------------------------------------------- helpers
 
+const n = (v) => String(Number(v.toFixed(2)));
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const n = (v) => Number(v.toFixed(2));
 
-function text(x, y, s, { size, weight = 400, fill, family, anchor, spacing } = {}) {
-  const attrs = [`x="${n(x)}"`, `y="${n(y)}"`, `font-size="${size}"`, `font-weight="${weight}"`, `fill="${fill}"`];
-  if (family) attrs.push(`font-family="${family}"`);
-  if (anchor) attrs.push(`text-anchor="${anchor}"`);
-  if (spacing) attrs.push(`letter-spacing="${spacing}"`);
-  return `<text ${attrs.join(" ")}>${esc(s)}</text>`;
+// Moves an absolute path sideways. Font outlines only use M, L, H, V, Q, C and Z.
+function shift(path, dx) {
+  return path.replace(/([MLHVQCZ])([^MLHVQCZ]*)/g, (_, cmd, args) => {
+    const nums = args.match(/-?[\d.]+/g) ?? [];
+    return cmd + nums.map((v, i) => (cmd === "H" || (cmd !== "V" && i % 2 === 0) ? n(Number(v) + dx) : v)).join(" ");
+  });
 }
 
-function starPath(cx, cy, r) {
-  const pts = [];
-  for (let i = 0; i < 10; i++) {
-    const a = -Math.PI / 2 + (i * Math.PI) / 5;
-    const rr = i % 2 === 0 ? r : r * 0.42;
-    pts.push(`${n(cx + rr * Math.cos(a))},${n(cy + rr * Math.sin(a))}`);
+// Sets one line of large type. Returns the markup and the width it takes up.
+function type(face, s, x, y, size, fill, tracking = 0) {
+  const { glyphs, kern } = FACES[face];
+  let pen = 0, d = "", prev = "";
+  for (const ch of s) {
+    if (!glyphs[ch]) throw new Error(`no outline for "${ch}" in ${face}, add it in make-lettering.py`);
+    if (prev) pen += (kern[prev + ch] ?? 0) + tracking;
+    d += shift(glyphs[ch][1], pen);
+    pen += glyphs[ch][0];
+    prev = ch;
   }
-  return `M${pts.join(" L")} Z`;
+  const k = size / 1000;
+  return { width: pen * k, svg: `<path transform="translate(${n(x)} ${n(y)}) scale(${Number(k.toFixed(4))})" fill="${fill}" d="${d}"/>` };
 }
 
-// A row of stars that light up one after another.
-function starRow(x, cy, count, r, gap, fill, dur = 3.5) {
-  let out = "";
-  for (let i = 0; i < count; i++) {
-    const values = Array.from({ length: count + 1 }, (_, k) => (k === i ? "1" : "0.28")).join(";");
-    out += `<path d="${starPath(x + r + i * (2 * r + gap), cy, r)}" fill="${fill}" opacity="0.28">` +
-      `<animate attributeName="opacity" values="${values}" dur="${dur}s" repeatCount="indefinite"/></path>`;
-  }
-  return out;
-}
+const note = (s, x, y, size, fill, extra = "") => `<text x="${n(x)}" y="${n(y)}" font-size="${size}" fill="${fill}"${extra}>${esc(s)}</text>`;
 
-// Small twinkling stars scattered over a banner.
-function sparkles(points, fill) {
-  return points.map(([x, y, r, begin]) =>
-    `<path d="${starPath(x, y, r)}" fill="${fill}" opacity="0.2">` +
-    `<animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="${begin}s" repeatCount="indefinite"/></path>`).join("");
-}
-
-function open(w, h, label, id, t, body) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="100%" role="img" aria-label="${esc(label)}">
-  <title>${esc(label)}</title>
-  <defs>
-    <clipPath id="clip-${id}"><rect width="${w}" height="${h}" rx="22"/></clipPath>
-    <radialGradient id="glow-${id}" cx="18%" cy="12%" r="65%">
-      <stop offset="0%" stop-color="${t.accent}" stop-opacity="${t.glow}"/>
-      <stop offset="100%" stop-color="${t.accent}" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <g clip-path="url(#clip-${id})" font-family="${SANS}">
-    <rect width="${w}" height="${h}" rx="22" fill="${t.canvas}"/>
-${body}
-  </g>
-  <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="22" fill="none" stroke="${t.frame}" stroke-width="1"/>
+function svg(w, h, label, css, body) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${esc(label)}">
+<style>text { font-family: ${SYSTEM}; }${css}</style>
+${body.join("\n")}
 </svg>
 `;
 }
 
 // ---------------------------------------------------------------- header
 
-function tile(t, d, x, y, w, h, narrow) {
-  const pad = narrow ? 14 : 24;
-  const lx = x + pad;
-  const inner = w - pad * 2;
-  const labelSize = narrow ? 10 : 11;
-  const valueSize = narrow ? (d.value.length > 7 ? 23 : 27) : (d.value.length > 6 ? 34 : 36);
-  const labelY = y + (narrow ? 26 : 30);
-  const valueY = y + (narrow ? 62 : 78);
-  const subY = y + (narrow ? 82 : 104);
-  const animY = y + h - (narrow ? 22 : 28);
-  const label = narrow ? d.label : `${d.label} / ${d.context}`;
+// PawMill's dog runs on the line as if it were a treadmill: four frames, one tick
+// of the belt per stride. It stands still for people who turn animations off.
+const RUN = `
+.dog { animation: run .72s steps(4) infinite; }
+.belt { animation: belt .72s linear infinite; }
+@keyframes run { to { transform: translateX(-512px); } }
+@keyframes belt { to { stroke-dashoffset: 28; } }
+@media (prefers-reduced-motion: reduce) { .dog, .belt { animation: none; } }
+`;
 
-  let out = `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="${t.tile}" stroke="${t.line}" stroke-width="1"/>`;
-  out += text(lx, labelY, label, { size: labelSize, weight: 700, fill: t.muted, family: MONO, spacing: 0.8 });
-  out += text(lx, valueY, d.value, { size: valueSize, weight: 800, fill: t.hi, family: MONO });
+function layout(t, L) {
+  const out = [];
+  let end = 0;
+  for (const [s, y] of L.name) {
+    // J and M carry a little space on their left, pull them back to the margin.
+    const line = type("display", s, -L.nameSize * 0.02, y, L.nameSize, t.ink, -22);
+    out.push(line.svg);
+    end = line.width - L.nameSize * 0.02;
+  }
+  if (L.korean) out.push(type("korean", content.korean, end + L.korean.gap, L.name.at(-1)[1], L.korean.size, t.soft).svg);
 
-  // Badge on the right of the big number (wide layout only, the narrow tile has no room).
-  if (d.badge && !narrow) {
-    const bw = d.kind === "stars" ? 76 : 64;
-    const bx = x + w - pad - bw;
-    const by = y + 52;
-    const [bg, line, ink] = d.kind === "bar" ? [t.goodBg, t.goodLine, t.good]
-      : d.kind === "stars" ? [t.starBg, t.starLine, t.star] : [t.pill, t.pillLine, t.accent];
-    out += `<rect x="${bx}" y="${by}" width="${bw}" height="24" rx="12" fill="${bg}" stroke="${line}" stroke-width="1"/>`;
-    if (d.kind === "live") {
-      out += `<circle cx="${bx + 14}" cy="${by + 12}" r="3.2" fill="${ink}"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>`;
-      out += text(bx + 40, by + 16, d.badge, { size: 11, weight: 700, fill: ink, family: MONO, anchor: "middle" });
-    } else {
-      out += text(bx + bw / 2, by + 16, d.badge, { size: 11.5, weight: 700, fill: ink, family: MONO, anchor: "middle" });
+  const { size, y, step, split } = L.slogan;
+  [content.role, ...(split ? content.promiseNarrow : [content.promise])].forEach((s, i) => {
+    out.push(type("text", s, 0, y + i * step, (i && L.slogan.promiseSize) || size, i ? t.soft : t.ink, -6).svg);
+  });
+
+  // The sprite is 128 px square. Its paws touch the ground at 120 and its nose ends at 116.
+  const box = 128 * L.dog;
+  const x = L.w - L.dogRight - 116 * L.dog;
+  out.push(`<svg x="${n(x)}" y="${n(L.ground - 120 * L.dog)}" width="${n(box)}" height="${n(box)}" viewBox="0 0 128 128"><image class="dog" href="data:image/png;base64,${DOG}" width="512" height="128" style="image-rendering: pixelated"/></svg>`);
+  out.push(`<path d="M0 ${L.ground + 1}H${L.w}" stroke="${t.line}" stroke-width="2"/>`);
+  out.push(`<path class="belt" d="M0 ${L.ground + 6}H${L.w}" stroke="${t.tick}" stroke-width="4" stroke-dasharray="1 27"/>`);
+
+  const N = L.numbers;
+  if (N) content.numbers.forEach((item, i) => {
+    const nx = N.x[i % N.x.length];
+    const ny = N.y[Math.floor(i / N.x.length)];
+    let at = nx;
+    if (item.was) {
+      const was = type("text", item.was, at, ny, N.size * 0.8, t.soft, -4);
+      out.push(was.svg);
+      at += was.width + N.size * 0.24;
     }
-  }
-  out += text(lx, subY, narrow ? d.subNarrow : d.sub, { size: narrow ? 11.5 : 12, fill: t.muted });
-
-  if (d.kind === "bar") {
-    const short = n(inner * 0.16);
-    out += `<rect x="${lx}" y="${animY}" width="${inner}" height="8" rx="4" fill="${t.track}"/>`;
-    out += `<rect x="${lx}" y="${animY}" width="${inner}" height="8" rx="4" fill="${t.good}">` +
-      `<animate attributeName="width" values="${inner};${inner};${short};${short};${inner}" keyTimes="0;0.15;0.45;0.88;1" dur="5.2s" repeatCount="indefinite"/>` +
-      `<animate attributeName="fill" values="${t.bad};${t.bad};${t.good};${t.good};${t.bad}" keyTimes="0;0.15;0.45;0.88;1" dur="5.2s" repeatCount="indefinite"/></rect>`;
-  } else if (d.kind === "live") {
-    const heights = [10, 14, 18, 13, 20, 16, 23, 19];
-    const bw = narrow ? 13 : 18;
-    const gap = narrow ? 6 : 6;
-    const base = animY + 12;
-    heights.forEach((hh, i) => {
-      const bx = lx + i * (bw + gap);
-      const last = i >= heights.length - 2;
-      const fill = i === heights.length - 1 ? t.good : t.accent;
-      const op = last ? 1 : n(0.45 + i * 0.09);
-      const alt = i === heights.length - 1 ? hh + 5 : hh - 7;
-      out += `<rect x="${bx}" y="${base - hh}" width="${bw}" height="${hh}" rx="2" fill="${fill}" opacity="${op}">` +
-        (last ? `<animate attributeName="height" values="${hh};${alt};${hh}" dur="${i % 2 ? 2.2 : 2.6}s" repeatCount="indefinite"/>` +
-          `<animate attributeName="y" values="${base - hh};${base - alt};${base - hh}" dur="${i % 2 ? 2.2 : 2.6}s" repeatCount="indefinite"/>` : "") +
-        `</rect>`;
-    });
-  } else if (d.kind === "stars") {
-    out += starRow(lx, animY + 2, 5, narrow ? 7 : 8, narrow ? 6 : 7, t.star);
-    if (!narrow) out += text(lx + 124, animY + 6, "Star them on GitHub", { size: 11.5, weight: 600, fill: t.muted, family: MONO });
-  } else if (d.kind === "pulse") {
-    const s = inner / 234;
-    const pts = [[0, 0], [40, 0], [52, -14], [64, 10], [76, -6], [88, 0], [140, 0], [152, -12], [164, 8], [176, -4], [188, 0], [234, 0]];
-    const dpath = pts.map(([px, py], i) => `${i ? "L" : "M"} ${n(lx + px * s)} ${n(animY + 4 + py)}`).join(" ");
-    out += `<path d="${dpath}" fill="none" stroke="${t.good}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="280" stroke-dashoffset="280">` +
-      `<animate attributeName="stroke-dashoffset" values="280;0;0;-280" keyTimes="0;0.45;0.78;1" dur="3.6s" repeatCount="indefinite"/></path>`;
-  }
-  return `    <g>${out}</g>`;
+    out.push(type("display", item.value, at, ny, N.size, item.accent ? t.accent : t.ink, -10).svg);
+    item.notes.forEach((s, k) => out.push(note(s, nx, ny + N.gap + k * N.step, N.note, t.soft)));
+  });
+  return out;
 }
 
-function chips(t, x, y, list, maxRight) {
-  let out = "";
-  let cx = x;
-  let cy = y;
-  for (const [label, w] of list) {
-    if (cx + w > maxRight) { cx = x; cy += 36; }
-    out += `<rect x="${cx}" y="${cy}" width="${w}" height="28" rx="8" fill="${t.chip}" stroke="${t.chipLine}" stroke-width="1"/>`;
-    out += text(cx + w / 2, cy + 18, label, { size: 12, weight: 600, fill: t.mid, anchor: "middle" });
-    cx += w + 8;
-  }
-  return { svg: out, bottom: cy + 28 };
-}
-
-function pill(t, x, y, w) {
-  return `<rect x="${x}" y="${y}" width="${w}" height="28" rx="14" fill="${t.pill}" stroke="${t.pillLine}" stroke-width="1"/>` +
-    `<circle cx="${x + 18}" cy="${y + 14}" r="4" fill="${t.good}"><animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite"/></circle>` +
-    text(x + 30, y + 18.5, content.pill, { size: 11.5, weight: 700, fill: t.accent, spacing: 0.5 });
-}
-
-function headerWide(theme) {
+function header(theme, L) {
   const t = THEMES[theme];
-  const id = `header-${theme}`;
-  let b = `    <rect x="24" y="24" width="548" height="328" rx="18" fill="${t.hero}" stroke="${t.line}" stroke-width="1"/>
-    <rect x="24" y="24" width="548" height="328" rx="18" fill="url(#glow-${id})"/>
-    ${pill(t, 52, 52, 236)}
-    ${text(52, 138, content.name, { size: 48, weight: 800, fill: t.hi, spacing: -1.2 })}
-    ${text(356, 136, content.nameKo, { size: 22, weight: 600, fill: t.name2 })}
-    ${text(52, 182, content.lead, { size: 17, weight: 600, fill: t.mid })}
-    ${text(52, 210, content.body[0], { size: 14, fill: t.muted })}
-    ${text(52, 232, content.body[1], { size: 14, fill: t.muted })}
-    ${chips(t, 52, 266, content.chips, 560).svg}
-    ${text(52, 328, content.foot, { size: 11.5, weight: 500, fill: t.muted, family: MONO })}
-`;
-  const pos = [[588, 24], [890, 24], [588, 196], [890, 196]];
-  content.tiles.forEach((d, i) => { b += tile(t, d, pos[i][0], pos[i][1], 286, 156, false) + "\n"; });
-  return open(1200, 376, content.label, id, t, b);
+  const main = layout(t, L);
+  if (theme !== "dark" || L !== HEADER[""]) return svg(L.w, L.h, content.label, RUN, main);
+  const swap = "\n.pinned { display: none; }\n@media (max-width: 420px) { .main { display: none; } .pinned { display: inline; } }\n";
+  return svg(L.w, L.h, content.label, RUN + swap, ['<g class="main">', ...main, '</g>', '<g class="pinned">', ...layout(t, PINNED), "</g>"]);
 }
 
-function headerNarrow(theme) {
+// ---------------------------------------------------------------- load-test chart
+
+function chart(theme, L) {
   const t = THEMES[theme];
-  const id = `header-m-${theme}`;
-  const W = 420;
-  const row = chips(t, 36, 196, content.chips, W - 36);
-  const heroH = row.bottom + 44 - 16;
-  let b = `    <rect x="16" y="16" width="${W - 32}" height="${heroH}" rx="18" fill="${t.hero}" stroke="${t.line}" stroke-width="1"/>
-    <rect x="16" y="16" width="${W - 32}" height="${heroH}" rx="18" fill="url(#glow-${id})"/>
-    ${pill(t, 36, 36, 236)}
-    ${text(W - 36, 55, content.nameKo, { size: 15, weight: 600, fill: t.name2, anchor: "end" })}
-    ${text(36, 116, content.name, { size: 40, weight: 800, fill: t.hi, spacing: -1 })}
-    ${text(36, 148, content.leadNarrow[0], { size: 15.5, weight: 600, fill: t.mid })}
-    ${text(36, 170, content.leadNarrow[1], { size: 15.5, weight: 600, fill: t.mid })}
-    ${row.svg}
-    ${text(36, row.bottom + 26, content.footNarrow, { size: 11, weight: 500, fill: t.muted, family: MONO })}
-`;
-  const top = 16 + heroH + 14;
-  const tw = (W - 32 - 14) / 2;
-  const th = 128;
-  const pos = [[16, top], [16 + tw + 14, top], [16, top + th + 14], [16 + tw + 14, top + th + 14]];
-  content.tiles.forEach((d, i) => { b += tile(t, d, pos[i][0], pos[i][1], tw, th, true) + "\n"; });
-  return open(W, top + th * 2 + 14 + 16, content.label, id, t, b);
-}
-
-// ---------------------------------------------------------------- star banner
-
-function starBanner(theme, narrow) {
-  const t = THEMES[theme];
-  const s = content.star;
-  const id = `star-${narrow ? "m-" : ""}${theme}`;
-  const W = narrow ? 420 : 1200;
-  const H = narrow ? 206 : 132;
-  const label = `${s.title}. ${s.body}`;
-  let b = `    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#glow-${id})"/>\n`;
-  const kickerW = 124;
-  const kicker = (x, y) =>
-    `<rect x="${x}" y="${y}" width="${kickerW}" height="26" rx="13" fill="${t.starBg}" stroke="${t.starLine}" stroke-width="1"/>` +
-    `<path d="${starPath(x + 17, y + 13, 6)}" fill="${t.star}"><animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/></path>` +
-    text(x + 30, y + 17.5, s.kicker, { size: 11.5, weight: 700, fill: t.star, family: MONO, spacing: 0.8 });
-  if (narrow) {
-    b += `    ${kicker(28, 26)}
-    ${text(28, 86, s.titleNarrow[0], { size: 23, weight: 800, fill: t.hi, spacing: -0.4 })}
-    ${text(28, 114, s.titleNarrow[1], { size: 23, weight: 800, fill: t.hi, spacing: -0.4 })}
-    ${text(28, 144, s.bodyNarrow[0], { size: 13, fill: t.muted })}
-    ${text(28, 164, s.bodyNarrow[1], { size: 13, fill: t.muted })}
-    ${starRow(28, 186, 5, 7, 6, t.star, 3)}
-    ${sparkles([[330, 40, 6, 0], [378, 74, 4, 0.9], [352, 108, 5, 1.7]], t.star)}
-`;
-  } else {
-    b += `    ${kicker(40, 28)}
-    ${text(40, 86, s.title, { size: 28, weight: 800, fill: t.hi, spacing: -0.5 })}
-    ${text(40, 111, s.body, { size: 14, fill: t.muted })}
-    <rect x="968" y="44" width="192" height="44" rx="22" fill="${t.starBg}" stroke="${t.starLine}" stroke-width="1"/>
-    ${starRow(984, 66, 1, 9, 0, t.star, 1.8)}
-    ${text(1012, 71.5, s.cta, { size: 15, weight: 700, fill: t.star })}
-    ${sparkles([[860, 34, 6, 0], [912, 96, 4, 0.7], [822, 84, 5, 1.4], [760, 40, 3.5, 2.1], [938, 50, 3, 1.1]], t.star)}
-`;
-  }
-  return open(W, H, label, id, t, b);
-}
-
-// ---------------------------------------------------------------- footer
-
-function footer(theme, narrow) {
-  const t = THEMES[theme];
-  const f = content.footer;
-  const id = `footer-${narrow ? "m-" : ""}${theme}`;
-  const W = narrow ? 420 : 1200;
-  const H = narrow ? 138 : 104;
-  const cx = W / 2;
-  let b = `    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#glow-${id})"/>\n`;
-  // A soft wave that drifts sideways behind the text.
-  const wave = (y, amp, dur, op) => {
-    let d = `M ${-W} ${y}`;
-    for (let x = -W; x < W * 2; x += W / 4) d += ` q ${W / 8} ${-amp} ${W / 4} 0 t ${W / 4} 0`;
-    return `<path d="${d} V ${H} H ${-W} Z" fill="${t.accent}" opacity="${op}">` +
-      `<animateTransform attributeName="transform" type="translate" values="0 0;${W / 2} 0;0 0" dur="${dur}s" repeatCount="indefinite"/></path>`;
-  };
-  b += `    ${wave(H - 26, 10, 14, 0.07)}${wave(H - 16, 7, 9, 0.09)}\n`;
-  if (narrow) {
-    b += `    ${text(cx, 44, f.line, { size: 20, weight: 800, fill: t.hi, anchor: "middle" })}
-    ${text(cx, 70, f.subNarrow[0], { size: 12.5, fill: t.muted, anchor: "middle" })}
-    ${text(cx, 88, f.subNarrow[1], { size: 12.5, fill: t.muted, anchor: "middle" })}
-    ${sparkles([[44, 36, 5, 0], [376, 40, 5, 1.2]], t.star)}
-`;
-  } else {
-    b += `    ${text(cx, 46, f.line, { size: 22, weight: 800, fill: t.hi, anchor: "middle" })}
-    ${text(cx, 72, f.sub, { size: 13.5, fill: t.muted, anchor: "middle" })}
-    ${sparkles([[380, 38, 6, 0], [820, 38, 6, 1.1], [330, 66, 3.5, 1.9], [870, 66, 3.5, 0.6]], t.star)}
-`;
-  }
-  return open(W, H, f.line, id, t, b);
+  const c = content.chart;
+  const out = [];
+  const room = L.w - L.name - (L.name ? 110 : 0);
+  const px = (ms) => (room * ms) / c.before.ms;
+  const top = L.name ? 0 : 24;
+  [[c.before, t.bar], [c.after, t.accent]].forEach(([row, fill], i) => {
+    const y = top + i * L.row;
+    const mid = y + L.bar / 2 + L.value * 0.35;
+    if (L.name) out.push(note(row.name, 0, y + L.bar / 2 + 5, L.note, t.soft));
+    else out.push(note(row.name, 0, y - 9, L.note, t.soft));
+    out.push(`<rect x="${L.name}" y="${y}" width="${n(px(row.ms))}" height="${L.bar}" fill="${fill}"/>`);
+    const inside = !L.name && i === 0;
+    const w = type("display", row.value, 0, 0, L.value, t.ink, -8).width;
+    const beside = L.name + px(row.ms) + 12;
+    out.push(type("display", row.value, inside ? L.w - w - 10 : beside, mid, L.value, inside ? t.page : i ? t.accent : t.ink, -8).svg);
+  });
+  const bx = L.name + px(c.budget.ms);
+  const bottom = top + L.row + L.bar;
+  out.push(`<path d="M${n(bx)} ${bottom + 6}v18" stroke="${t.soft}" stroke-width="2"/>`);
+  out.push(note(c.budget.name, bx + 9, bottom + 21, L.note, t.soft));
+  return svg(L.w, L.h, c.label, "", out);
 }
 
 // ---------------------------------------------------------------- write
 
-mkdirSync(ASSETS, { recursive: true });
-const files = {};
-for (const theme of ["dark", "light"]) {
-  files[`header-${theme}.svg`] = headerWide(theme);
-  files[`header-mobile-${theme}.svg`] = headerNarrow(theme);
-  files[`star-banner-${theme}.svg`] = starBanner(theme, false);
-  files[`star-banner-mobile-${theme}.svg`] = starBanner(theme, true);
-  files[`footer-${theme}.svg`] = footer(theme, false);
-  files[`footer-mobile-${theme}.svg`] = footer(theme, true);
-}
-for (const [name, svg] of Object.entries(files)) {
-  if (/[\u00B7\u2022]/.test(svg)) throw new Error(`${name}: middle dots are not allowed in banner text`);
-  writeFileSync(join(ASSETS, name), svg);
-  console.log(`${name}  ${svg.length} bytes`);
+for (const theme of Object.keys(THEMES)) {
+  const files = {};
+  for (const [size, L] of Object.entries(HEADER)) files[`header${size}-${theme}.svg`] = header(theme, L);
+  for (const [size, L] of Object.entries(CHART)) files[`srs-chart${size}-${theme}.svg`] = chart(theme, L);
+  for (const [name, body] of Object.entries(files)) {
+    writeFileSync(join(ASSETS, name), body);
+    console.log(`${name}  ${Math.round(body.length / 1024)} KB`);
+  }
 }

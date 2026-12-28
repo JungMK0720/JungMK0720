@@ -284,7 +284,8 @@ def mate_card(theme):
 
 
 if __name__ == "__main__":
-    jobs = {"header": header, "srs-chart": srs_chart, "mate-card": mate_card}
+    # The header and the load-test chart now come from build-banners.mjs.
+    jobs = {"mate-card": mate_card}
     for name, fn in jobs.items():
         for theme in ("light", "dark"):
             path = os.path.join(ASSETS, f"{name}-{theme}.svg")

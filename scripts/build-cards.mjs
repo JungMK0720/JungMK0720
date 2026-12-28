@@ -21,19 +21,18 @@ const OUT = process.argv[2] ?? "dist";
 
 const THEMES = {
   light: {
-    bg: "#FFFFFF", border: "#E1E6EE", ink: "#162431", text: "#394553", muted: "#5C6874", faint: "#8B96A5",
-    accent: "#2F6BDB", navy: "#002968", track: "#EEF2F7",
-    scale: ["#EEF2F7", "#BBD3F5", "#7FAAEB", "#3B7DE0", "#002968"],
-    split: ["#002968", "#7FAAEB"],
+    ink: "#1F2328", text: "#1F2328", muted: "#57606A", faint: "#656D76",
+    accent: "#0F766E", track: "#EAEEF2",
+    scale: ["#EAEEF2", "#B9DFDA", "#74BDB3", "#2F9287", "#0F5F58"],
+    split: ["#0F766E", "#8C959F"], levels: ["#74BDB3", "#2F9287", "#0F5F58"],
   },
   dark: {
-    bg: "#0D1117", border: "#30363D", ink: "#E6EDF3", text: "#C9D1D9", muted: "#8B949E", faint: "#6E7681",
-    accent: "#8AB8FF", navy: "#8AB8FF", track: "#161B22",
-    scale: ["#161B22", "#0B2E63", "#0F4AA0", "#2F6BDB", "#8AB8FF"],
-    split: ["#8AB8FF", "#2F6BDB"],
+    ink: "#E6EDF3", text: "#E6EDF3", muted: "#9DA7B3", faint: "#8B949E",
+    accent: "#3FB9A8", track: "#1C2128",
+    scale: ["#1C2128", "#12433E", "#1B6C64", "#2A9689", "#5CD3C3"],
+    split: ["#3FB9A8", "#6E7681"], levels: ["#1B6C64", "#2A9689", "#5CD3C3"],
   },
 };
-const LEET = { Easy: "#1CBABA", Medium: "#FFB800", Hard: "#F63737" };
 const FONT = `-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif`;
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -176,16 +175,21 @@ function ago(iso, now) {
   return `${Math.floor(d / 365)}y ago`;
 }
 
-function card(theme, w, h, label, body, css = "") {
-  const t = THEMES[theme];
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${esc(label)}">
+/*
+ * Fixed: 28DEC2026
+ * Purpose: 테두리와 바탕을 없애고 그림 왼쪽 끝을 README 글의 왼쪽 끝에 맞춘다. 움직임을 줄인 환경에서는 멈춘 그림을 보여 준다.
+ * Expected Effect: The charts sit on the page like text instead of looking like cards, their labels get larger, and they stay still for people who prefer reduced motion.
+ */
+function card(w, h, label, body, css = "") {
+  const [left, top] = [20, 16];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${left} ${top} ${w - left} ${h - top}" width="${w - left}" height="${h - top}" role="img" aria-label="${esc(label)}">
 <style>
 text { font-family: ${FONT}; font-variant-numeric: tabular-nums; }
 .in { opacity: 0; animation: in .5s ease-out forwards; }
 @keyframes in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 ${css}
+@media (prefers-reduced-motion: reduce) { .in, .c, .now { animation: none; opacity: 1; } }
 </style>
-<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="12" fill="${t.bg}" stroke="${t.border}"/>
 ${body}
 </svg>`;
 }
@@ -196,6 +200,11 @@ ${body}
 // weeks, so the squares stay readable on a phone instead of shrinking to dots.
 const NARROW_WEEKS = 22;
 
+/*
+ * Fixed: 28DEC2026
+ * Purpose: 글씨를 키우고, 테두리가 없어져 남은 오른쪽 여백을 잘라 본문 폭에 맞춘다.
+ * Expected Effect: The calendar lines up with both edges of the text and its labels are easier to read.
+ */
 function calendarCard(theme, d, narrow = false) {
   const t = THEMES[theme];
   const H = 204, cell = 11, step = 14, oy = 68;
@@ -203,14 +212,14 @@ function calendarCard(theme, d, narrow = false) {
   const skip = d.grid.length - weeks;
   const grid = d.grid.slice(skip);
   const months = d.months.map((m) => ({ ...m, col: m.col - skip })).filter((m) => m.col >= 0);
-  const ox = narrow ? 46 : 52;
+  const ox = narrow ? 51 : 53;
   const W = narrow ? ox + weeks * step + 18 : 832;
   const right = W - 20;
   let b = "";
   b += T(20, 34, narrow ? `Last ${weeks} weeks` : "Contributions in the last year", 15, t.ink, 'font-weight="600"');
   b += T(right, 34, narrow ? `${num(d.total)} in 12 months` : `${num(d.total)} across ${USERS.length} accounts`, 12, t.muted, 'text-anchor="end"');
-  for (const [r, lab] of [[1, "Mon"], [3, "Wed"], [5, "Fri"]]) b += T(20, oy + r * step + 9, lab, 10, t.muted);
-  for (const m of months) b += T(ox + m.col * step, 60, m.label, 10, t.muted);
+  for (const [r, lab] of [[1, "Mon"], [3, "Wed"], [5, "Fri"]]) b += T(20, oy + r * step + 10, lab, 12, t.muted);
+  for (const m of months) b += T(ox + m.col * step, 59, m.label, 12, t.muted);
   let css = `.c { transform-box: fill-box; transform-origin: center; animation: wave 9s ease-in-out infinite; }
 @keyframes wave { 0%, 10%, 100% { transform: scale(1); } 5% { transform: scale(.5); } }
 .now { animation: now 1.8s ease-in-out infinite; }
@@ -228,91 +237,101 @@ function calendarCard(theme, d, narrow = false) {
   b += `<rect class="now" x="${ox + last * step - 2}" y="${oy + lr * step - 2}" width="${cell + 4}" height="${cell + 4}" rx="4" fill="none" stroke="${t.accent}" stroke-width="1.5"/>`;
   const note = narrow ? "Both accounts, redrawn nightly"
     : d.restricted > 0 ? "Both accounts combined, private contributions included, redrawn every night" : "Both accounts combined, redrawn every night";
-  b += T(20, 190, note, 10.5, t.faint);
-  const lx = right - 5 * step - 28;
-  b += T(lx - 6, 190, "Less", 10, t.muted, 'text-anchor="end"');
+  b += T(20, 191, note, 12, t.muted);
+  const lx = right - 5 * step - 33;
+  b += T(lx - 6, 191, "Less", 12, t.muted, 'text-anchor="end"');
   t.scale.forEach((c, i) => { b += `<rect x="${lx + i * step}" y="181" width="${cell}" height="${cell}" rx="2.5" fill="${c}"/>`; });
-  b += T(lx + 5 * step + 2, 190, "More", 10, t.muted);
-  return card(theme, W, H, `${d.total} contributions in the last year across ${USERS.join(" and ")}`, b, css);
+  b += T(lx + 5 * step + 2, 191, "More", 12, t.muted);
+  return card(right + 2, H, `${d.total} contributions in the last year across ${USERS.join(" and ")}`, b, css);
 }
 
 // ---------------------------------------------------------------- 2. stats
 
+/*
+ * Fixed: 28DEC2026
+ * Purpose: 휴대폰에서 9px까지 작아지던 글씨를 키우고, LeetCode 난이도 설명을 막대 아래로 내린다.
+ * Expected Effect: The labels stay readable when the chart shrinks to phone width.
+ */
 function statsCard(theme, d) {
   const t = THEMES[theme];
-  const W = 408, H = 236;
+  const W = 408, H = 264;
   let b = "";
   b += T(20, 34, "Last 12 months", 15, t.ink, 'font-weight="600"');
   const big = [["Contributions", num(d.total)], ["Last 30 days", num(d.last30)], ["LeetCode solved", d.leet ? num(d.leet.solved) : "-"]];
   big.forEach(([label, v], i) => {
     const x = 20 + i * 126;
     b += `<g class="in" style="animation-delay:${100 + i * 90}ms">`;
-    b += T(x, 84, v, 30, t.navy, 'font-weight="700" letter-spacing="-0.5"');
-    b += T(x, 104, label, 11, t.muted);
+    b += T(x, 84, v, 30, t.ink, 'font-weight="700" letter-spacing="-0.5"');
+    b += T(x, 106, label, 13, t.muted);
     b += `</g>`;
   });
-  b += T(20, 134, "By account", 11.5, t.text);
+  b += T(20, 142, "By account", 13, t.text);
   const bw = 368;
-  b += `<rect x="20" y="144" width="${bw}" height="8" rx="4" fill="${t.track}"/>`;
+  b += `<rect x="20" y="152" width="${bw}" height="8" rx="4" fill="${t.track}"/>`;
   let x = 20;
   d.perUser.forEach((u, i) => {
     const w = d.total ? (u.total / d.total) * bw : 0;
-    b += `<rect x="${x.toFixed(1)}" y="144" width="0" height="8" rx="4" fill="${t.split[i]}"><animate attributeName="width" from="0" to="${w.toFixed(1)}" dur=".9s" begin=".3s" fill="freeze"/></rect>`;
+    b += `<rect x="${x.toFixed(1)}" y="152" width="0" height="8" rx="4" fill="${t.split[i]}"><animate attributeName="width" from="0" to="${w.toFixed(1)}" dur=".9s" begin=".3s" fill="freeze"/></rect>`;
     x += w;
   });
   d.perUser.forEach((u, i) => {
     const lx = 20 + i * 172;
-    b += `<circle cx="${lx + 4}" cy="166" r="4" fill="${t.split[i]}"/>`;
-    b += T(lx + 13, 170, `${u.login} ${num(u.total)}`, 11, t.muted);
+    b += `<circle cx="${lx + 4}" cy="176" r="4" fill="${t.split[i]}"/>`;
+    b += T(lx + 13, 180.5, `${u.login} ${num(u.total)}`, 13, t.muted);
   });
   if (d.leet) {
     const L = d.leet;
-    b += T(20, 200, "LeetCode by difficulty", 11.5, t.text);
-    [["Easy", L.easy, 176], ["Medium", L.medium, 246], ["Hard", L.hard, 330]].forEach(([k, v, kx]) => {
-      b += `<circle cx="${kx}" cy="196" r="4" fill="${LEET[k]}"/>`;
-      b += T(kx + 8, 200, `${k} ${num(v)}`, 11, t.muted);
+    b += T(20, 212, "LeetCode by difficulty", 13, t.text);
+    [["Easy", L.easy, 24], ["Medium", L.medium, 114], ["Hard", L.hard, 224]].forEach(([k, v, kx], i) => {
+      b += `<circle cx="${kx}" cy="246" r="4" fill="${t.levels[i]}"/>`;
+      b += T(kx + 9, 250.5, `${k} ${num(v)}`, 13, t.muted);
     });
-    b += `<rect x="20" y="210" width="${bw}" height="8" rx="4" fill="${t.track}"/>`;
+    b += `<rect x="20" y="222" width="${bw}" height="8" rx="4" fill="${t.track}"/>`;
     let sx = 20;
-    for (const [k, v] of [["Easy", L.easy], ["Medium", L.medium], ["Hard", L.hard]]) {
+    for (const [i, v] of [L.easy, L.medium, L.hard].entries()) {
       const w = L.solved ? (v / L.solved) * bw : 0;
-      b += `<rect x="${sx.toFixed(1)}" y="210" width="0" height="8" rx="4" fill="${LEET[k]}"><animate attributeName="width" from="0" to="${w.toFixed(1)}" dur=".9s" begin=".5s" fill="freeze"/></rect>`;
+      b += `<rect x="${sx.toFixed(1)}" y="222" width="0" height="8" rx="4" fill="${t.levels[i]}"><animate attributeName="width" from="0" to="${w.toFixed(1)}" dur=".9s" begin=".5s" fill="freeze"/></rect>`;
       sx += w;
     }
   }
-  return card(theme, W, H, `Last 12 months: ${d.total} contributions, ${d.last30} in the last 30 days`, b);
+  return card(W, H, `Last 12 months: ${d.total} contributions, ${d.last30} in the last 30 days`, b);
 }
 
 // ---------------------------------------------------------------- 3. recent repositories
 
+/*
+ * Fixed: 28DEC2026
+ * Purpose: 휴대폰에서 9px까지 작아지던 글씨를 키우고 줄 간격을 넓힌다.
+ * Expected Effect: Repository names, languages and dates stay readable at phone width.
+ */
 function recentCard(theme, d) {
   const t = THEMES[theme];
-  const W = 408, H = 236;
+  const W = 408, H = 264;
   let b = "";
   b += T(20, 34, "Recently pushed", 15, t.ink, 'font-weight="600"');
-  b += T(388, 34, "public repositories", 11, t.muted, 'text-anchor="end"');
+  b += T(388, 34, "public repositories", 13, t.muted, 'text-anchor="end"');
   const rows = d.repos.slice(0, 6);
   rows.forEach((r, i) => {
-    const y = 66 + i * 29;
+    const y = 70 + i * 34;
     const when = ago(r.pushedAt, d.now);
     const lang = r.primaryLanguage?.name ?? "";
     b += `<g class="in" style="animation-delay:${80 + i * 70}ms">`;
-    b += T(388, y, when, 11, t.muted, 'text-anchor="end"');
+    b += T(388, y, when, 13, t.muted, 'text-anchor="end"');
     if (lang) {
-      b += `<circle cx="252" cy="${y - 4}" r="4" fill="${r.primaryLanguage.color ?? t.faint}"/>`;
-      b += T(261, y, clip(lang, 11, 72), 11, t.muted);
+      b += `<circle cx="222" cy="${y - 4.5}" r="4" fill="${r.primaryLanguage.color ?? t.faint}"/>`;
+      b += T(231, y, clip(lang, 13, 84), 13, t.muted);
     }
     const [owner, name] = r.nameWithOwner.split("/");
-    const room = 220;
-    if (widthOf(owner + "/" + name, 12.5) <= room) {
-      b += `<text x="20" y="${y}" font-size="12.5"><tspan fill="${t.muted}">${esc(owner)}/</tspan><tspan fill="${t.ink}" font-weight="600">${esc(name)}</tspan></text>`;
+    const room = 208;
+    if (widthOf(owner + "/" + name, 13) <= room) {
+      b += `<text x="20" y="${y}" font-size="13"><tspan fill="${t.muted}">${esc(owner)}/</tspan><tspan fill="${t.ink}" font-weight="600">${esc(name)}</tspan></text>`;
     } else {
-      b += T(20, y, clip(name, 12.5, room), 12.5, t.ink, 'font-weight="600"');
+      b += T(20, y, clip(name, 13, room), 13, t.ink, 'font-weight="600"');
     }
     b += `</g>`;
   });
-  if (!rows.length) b += T(20, 80, "No public pushes yet.", 12, t.muted);
-  return card(theme, W, H, `Recently pushed public repositories: ${rows.map((r) => r.nameWithOwner).join(", ")}`, b);
+  if (!rows.length) b += T(20, 80, "No public pushes yet.", 13, t.muted);
+  return card(W, H, `Recently pushed public repositories: ${rows.map((r) => r.nameWithOwner).join(", ")}`, b);
 }
 
 // ---------------------------------------------------------------- assemble
