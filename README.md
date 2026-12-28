@@ -34,7 +34,20 @@
 
 ## Open source
 
-Both apps are free, show no ads, require no account, and collect no usage data. Bug reports, translations, and new characters or skins are welcome.
+<p>
+<a href="https://github.com/JungMK0720/PawMill"><picture>
+  <source media="(prefers-color-scheme: dark) and (min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/star-banner-dark.svg">
+  <source media="(prefers-color-scheme: dark) and (max-width: 579px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/star-banner-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 869px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/star-banner-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/star-banner-tablet-dark.svg">
+  <source media="(max-width: 579px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/star-banner-mobile-light.svg">
+  <source media="(min-width: 768px) and (max-width: 869px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/star-banner-mobile-light.svg">
+  <source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/star-banner-tablet-light.svg">
+  <img alt="A pixel dog runs on a button that says Give it a star. Free Windows apps, built in the open. No account, no ads, no telemetry. A star helps others find them." src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/star-banner-light.svg" width="100%">
+</picture></a>
+</p>
+
+PawMill and Decorate Folder are both GPL-3.0. Bug reports, translations, and new characters or skins are welcome.
 
 ### [PawMill](https://github.com/JungMK0720/PawMill)
 
@@ -491,3 +504,14 @@ I am learning Kubernetes and cloud fundamentals through labs and team deployment
 - Korean Tutoring Excellence Award (2024)
 
 Based in Seoul / Pangyo.
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (min-width: 1180px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: dark) and (max-width: 579px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/footer-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 869px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/footer-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/footer-tablet-dark.svg">
+  <source media="(max-width: 579px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/footer-mobile-light.svg">
+  <source media="(min-width: 768px) and (max-width: 869px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/footer-mobile-light.svg">
+  <source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/footer-tablet-light.svg">
+  <img alt="Thanks for stopping by. Stars, issues, and pull requests are always welcome. The pixel dog is asleep." src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/footer-light.svg" width="100%">
+</picture>
