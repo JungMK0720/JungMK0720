@@ -28,6 +28,7 @@ const APPS = [
 ];
 const LINKS = [
   { id: "play", icon: "play", text: "Play in browser", look: "demo" },
+  { id: "demo", icon: "play", text: "Live demo", look: "demo" },
   { id: "code", text: "Core code →", look: "code" },
   { id: "frontend", text: "Frontend repo →", look: "code" },
 ];
