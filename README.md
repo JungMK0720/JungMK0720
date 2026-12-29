@@ -295,6 +295,7 @@ MyBank lets you practice everyday banking tasks using mock customers and virtual
 ## Team project: D-MIN
 
 <p>
+<a href="https://team-laytime.github.io/D-MIN-front/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-demo-dark.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-demo-light.svg" alt="Open D-MIN live demo"></picture></a>
 <a href="https://github.com/team-laytime/D-MIN-front"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-frontend-dark.svg"><img src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/output/button-frontend-light.svg" alt="View D-MIN frontend repository on GitHub"></picture></a>
 <br>
 <sub>Completed final project for SKALA Cohort 4, team of 6. Handled deployment and monitoring.</sub>
@@ -302,7 +303,7 @@ MyBank lets you practice everyday banking tasks using mock customers and virtual
 
 D-MIN schedules port berths under weather limits and drafts reports or emails to cut wait costs.
 
-<a href="https://github.com/team-laytime/D-MIN-front"><img alt="D-MIN: live berth status, optimization candidates, AI claim briefing and counter-claim email" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/dmin-motion.webp" width="720"></a>
+<a href="https://team-laytime.github.io/D-MIN-front/"><img alt="D-MIN: live berth status, optimization candidates, AI claim briefing and counter-claim email" src="https://raw.githubusercontent.com/JungMK0720/JungMK0720/main/assets/shots/dmin-motion.webp" width="720"></a>
 
 - I fixed out-of-memory crashes by raising non-heap space (1.5 to 2 GiB limit, 75% to 55% heap).
 - I added automatic database migration checks so schema changes are verified during each deploy.
@@ -426,9 +427,8 @@ I am learning Kubernetes and cloud fundamentals through labs and team deployment
 
 <img src="https://img.shields.io/badge/Certifications-4-57606A?style=flat-square&labelColor=2D333B" alt="Certifications: 4"><br> Engineer Information Processing, Big Data Analysis Engineer, SQLD, ADsP.
 
-<img src="https://img.shields.io/badge/Awards-5-57606A?style=flat-square&labelColor=2D333B" alt="Awards: 5">
+<img src="https://img.shields.io/badge/Awards-4-57606A?style=flat-square&labelColor=2D333B" alt="Awards: 4">
 
-- SKALA Key Player Award, voted best teammate by Class 2 (2026)
 - Cultureland Pre-Mission Excellence Award, 3rd of 100 (2026)
 - TrustBuilder BM Competition Best Award, 1st of 27 (2026)
 - MJ Major Mentors Best Active Award (2025)
