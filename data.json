@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2027-01-01T23:36:49.918Z",
+  "window": {
+    "from": "2026-01-02",
+    "to": "2027-01-01"
+  },
+  "total": 8150,
+  "last30Days": 5136,
+  "perUser": [
+    {
+      "login": "JungMK0720",
+      "total": 4423
+    },
+    {
+      "login": "minkyu-k530",
+      "total": 3727
+    }
+  ],
+  "busiest": {
+    "label": "December 2026",
+    "count": 5427
+  },
+  "leetcode": {
+    "solved": 408,
+    "easy": 192,
+    "medium": 184,
+    "hard": 32
+  },
+  "baekjoon": {
+    "handle": "k5until30",
+    "rating": 863,
+    "solved": 182,
+    "class": 2
+  },
+  "recent": [
+    {
+      "repo": "naran-finance/naran-frontend",
+      "pushedAt": "2026-12-31T17:30:39Z"
+    },
+    {
+      "repo": "mybank-service/frontend",
+      "pushedAt": "2026-12-31T17:07:39Z"
+    },
+    {
+      "repo": "contest-prepare/gwangjang-insert-coin",
+      "pushedAt": "2026-12-31T02:26:22Z"
+    },
+    {
+      "repo": "JungMK0720/KibiPeek",
+      "pushedAt": "2026-12-30T14:44:24Z"
+    },
+    {
+      "repo": "JungMK0720/decorate-folder",
+      "pushedAt": "2026-12-30T04:07:01Z"
+    },
+    {
+      "repo": "JungMK0720/PawMill",
+      "pushedAt": "2026-12-29T21:34:38Z"
+    }
+  ]
+}
